@@ -45,4 +45,4 @@ df = pd.DataFrame(
     ],
 )
 
-df.to_csv("src/datasets/simple_dataset.csv")
+df.to_csv("datasets/simple_dataset.csv")

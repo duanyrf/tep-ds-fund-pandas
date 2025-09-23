@@ -1,1001 +1,1001 @@
 ,nome_aluno,idade,turma,nota_final,frequencia (%)
-0,Augusto Pastor,15,1B,5.0,79
-1,Ana Luiza Martins,16,3A,7.7,70
-2,Olivia da Rosa,14,3A,2.1,92
-3,Ana Lívia Novais,17,1A,6.8,64
-4,Yago Vargas,16,3A,3.4,73
-5,Sr. Apollo Macedo,14,2B,8.0,57
-6,Luana Rodrigues,15,3A,1.5,86
-7,Antônio Costela,16,2B,0.8,100
-8,Emilly Cavalcanti,14,3A,2.9,68
-9,Raul Macedo,14,2A,1.8,55
-10,Maria Cecília Lima,15,2A,3.1,91
-11,Erick Cavalcanti,16,2A,4.4,53
-12,Ana Liz Garcia,17,2B,6.5,54
-13,Davi Lucca Novais,17,2A,0.0,83
-14,Sra. Maria Eduarda Rodrigues,14,1B,2.7,65
-15,Leandro da Mota,17,1A,6.4,63
-16,Gael Henrique Mendes,14,3B,4.2,53
-17,Emanuelly Sampaio,17,2B,2.1,87
-18,Laura Freitas,15,1B,2.3,97
-19,Hellena Nogueira,14,2A,6.2,78
-20,Fernanda Moura,17,1A,4.4,75
-21,Bella Silva,15,3A,0.5,64
-22,Otto Mendes,14,2B,4.6,93
-23,Mateus Brito,14,1B,6.1,89
-24,Alana da Mata,15,3A,8.9,84
-25,Stella Freitas,17,2B,5.1,91
-26,Joaquim Costela,15,1B,0.1,63
-27,Srta. Ana Júlia Fernandes,17,2B,0.4,68
-28,Antony Montenegro,14,3A,1.8,76
-29,Letícia Sá,16,3A,5.0,92
-30,Clara Oliveira,16,3A,4.1,93
-31,Pedro da Cruz,17,2B,0.4,97
-32,Dra. Caroline Rodrigues,15,1A,5.7,91
-33,Manuela Silveira,16,3B,7.3,54
-34,Brenda Nascimento,17,2A,3.4,67
-35,Ana Cecília Cavalcante,17,1A,6.3,97
-36,Ana Campos,15,2B,6.7,52
-37,Ana Luiza Pinto,17,1B,6.2,83
-38,Srta. Alícia Barros,15,2B,7.0,56
-39,Aylla Lopes,17,2B,2.6,64
-40,Benício Porto,15,2A,7.0,95
-41,Emanuelly Macedo,16,1A,9.0,53
-42,Bernardo Caldeira,16,3B,1.7,71
-43,Vitor Gabriel Correia,17,1A,9.5,90
-44,Yan da Mata,15,1A,6.7,96
-45,Isaque Brito,16,3A,8.9,80
-46,Dr. Leandro da Cruz,17,1B,0.8,81
-47,Jade Azevedo,14,1A,3.3,88
-48,Joaquim da Mata,14,2A,6.1,93
-49,Isabela Costela,17,3A,9.1,77
-50,Sra. Juliana Siqueira,14,1B,9.1,92
-51,Dr. Bernardo Carvalho,14,2B,8.1,53
-52,Zoe Oliveira,17,2A,4.9,77
-53,Maria Flor Silveira,16,3B,8.3,50
-54,Davi Lucas Rios,17,1A,7.1,87
-55,Maria Clara Jesus,16,1A,1.0,68
-56,Maria Sophia Moreira,16,3B,8.6,88
-57,Manuella Camargo,14,2B,9.1,73
-58,Letícia Casa Grande,15,2A,8.9,54
-59,Sophia Campos,17,1A,2.9,52
-60,Aylla Peixoto,17,1B,6.3,100
-61,Carlos Eduardo Novaes,15,3B,6.6,50
-62,Elisa da Luz,16,1A,5.0,53
-63,João Miguel Costela,14,3B,5.6,79
-64,Mariane Marques,14,2A,8.4,57
-65,Maria Clara Santos,17,1B,3.0,52
-66,Brenda Souza,14,2B,2.0,97
-67,Alexandre Oliveira,15,2B,2.1,82
-68,Gabriela da Cruz,15,2A,9.4,84
-69,João Pedro Dias,14,1A,3.7,92
-70,Zoe Leão,16,1B,5.0,72
-71,Otto Caldeira,15,3B,2.3,81
-72,Isaque Pimenta,15,2B,4.6,67
-73,Dra. Bianca Caldeira,14,2B,9.4,81
-74,Bento Monteiro,15,3B,1.5,59
-75,Sarah Marques,17,3A,5.5,58
-76,Ana Liz Porto,14,3A,0.1,79
-77,Camila Carvalho,14,2B,4.1,55
-78,Sr. Renan Lima,16,2B,7.0,73
-79,Bella Albuquerque,14,1A,6.5,54
-80,Ana Julia da Mota,16,2A,8.1,91
-81,Leonardo Nogueira,17,1B,8.2,57
-82,Davi Lucca Silveira,14,3A,8.4,85
-83,Pedro Pinto,17,3A,7.4,75
-84,Murilo Moura,17,1A,9.0,73
-85,Thales Barbosa,15,3B,3.7,54
-86,Laís Leão,17,3B,9.4,61
-87,Dr. Benício Porto,16,1A,2.0,55
-88,Maria Alice Peixoto,15,1A,6.7,98
-89,Clara Cavalcante,17,2A,8.4,55
-90,Sra. Emanuelly Caldeira,15,2B,2.0,83
-91,Benicio Vargas,14,3B,1.6,54
-92,Anthony Gabriel Pimenta,16,2A,6.6,72
-93,Vicente Duarte,15,3A,5.0,66
-94,Maria Flor da Rocha,16,1A,0.6,97
-95,Srta. Maria Liz das Neves,16,1A,7.2,76
-96,Dr. Gael Freitas,14,1B,9.3,60
-97,Rhavi Nogueira,17,1A,5.3,54
-98,Emanuelly da Paz,15,1B,6.0,60
-99,Dr. Lucca das Neves,16,3A,6.0,84
-100,Lorena Costa,16,1A,7.0,59
-101,Dr. Heitor Andrade,14,2B,7.7,60
-102,Fernanda Barros,17,1B,9.5,59
-103,Ryan Pereira,16,2B,3.3,98
-104,Rafaela Novais,17,1A,1.4,57
-105,Liam Costela,14,3B,3.6,54
-106,Arthur Gabriel Ramos,14,2B,4.8,60
-107,Maria Eduarda Abreu,16,2B,5.9,57
-108,Brenda Nogueira,14,3A,9.7,95
-109,Bianca Alves,17,3B,2.1,69
-110,Vitor Hugo Albuquerque,16,1B,0.8,99
-111,Ana Júlia Sales,17,3B,4.7,65
-112,Nathan Costela,15,1B,2.5,64
-113,Miguel Vieira,14,3A,0.3,52
-114,Srta. Ana Clara Barros,17,2A,3.7,87
-115,João Pedro Moura,14,2A,4.9,100
-116,Sra. Kamilly Castro,16,3B,9.8,96
-117,Bella Silveira,15,3A,5.4,58
-118,Dra. Sabrina Peixoto,17,1B,4.3,75
-119,Benício Aragão,17,1B,2.8,62
-120,Sra. Clara Pires,15,2B,0.5,98
-121,Sr. Mathias da Cunha,15,3A,2.4,100
-122,João Guilherme Fonseca,15,1A,8.9,90
-123,Maria Alice da Cruz,16,1A,1.2,93
-124,Maria Julia Câmara,16,1A,6.0,69
-125,Arthur Gabriel Farias,15,1B,5.1,52
-126,Igor Novais,15,2B,7.1,79
-127,Clarice Souza,15,2A,6.1,99
-128,Apollo Sales,17,3B,9.0,70
-129,Larissa da Cunha,17,2A,0.4,71
-130,Emanuella Fogaça,16,1A,8.7,97
-131,Dra. Emanuella Macedo,17,1A,8.0,93
-132,Pietro Pastor,14,2A,4.6,60
-133,Ana Lívia da Cunha,16,3B,3.6,70
-134,Isabella da Luz,16,2B,7.5,82
-135,Maria Novaes,14,2B,0.8,69
-136,Lorenzo da Conceição,17,1B,2.8,99
-137,Joana da Mata,17,2A,8.5,57
-138,Dr. Isaque Souza,14,2A,4.0,82
-139,Eduardo Borges,16,2B,6.9,70
-140,Maya Castro,15,1A,5.7,79
-141,Anthony Gabriel Ferreira,14,2B,3.4,72
-142,Mathias Novaes,16,3B,2.1,81
-143,Liam Teixeira,14,1A,1.1,71
-144,Luiz Felipe Teixeira,16,1B,2.9,50
-145,Enzo Sá,15,2B,8.6,80
-146,Sara Alves,14,3B,3.5,53
-147,Cecília Novaes,16,3A,6.4,72
-148,Emanuella Casa Grande,16,2A,2.4,96
-149,Theodoro Mendonça,17,2A,5.9,91
-150,Pedro Casa Grande,14,3A,1.7,61
-151,Leandro Rios,14,1B,1.8,66
-152,João Gabriel Vieira,16,2A,9.8,98
-153,Sr. Marcelo Correia,16,3B,3.6,60
-154,Srta. Ana Clara Camargo,17,2A,8.9,69
-155,Oliver Novais,14,1A,3.8,68
-156,Caio Sales,15,3B,4.4,60
-157,João Pedro da Cruz,17,3B,9.2,79
-158,Raquel Viana,17,3A,4.2,60
-159,Maria Fernanda Gonçalves,14,1B,0.0,99
-160,Dra. Isabela Martins,15,1A,6.4,73
-161,Bianca Costela,14,2B,2.4,93
-162,Pietra Cardoso,15,2B,0.7,64
-163,Maria Alice da Mata,15,3A,8.1,69
-164,Sr. Joaquim Teixeira,16,1A,6.5,72
-165,Dr. João Pedro Vasconcelos,14,1B,2.4,60
-166,Beatriz Brito,15,3B,0.3,53
-167,Rafaela das Neves,14,1B,7.2,70
-168,Dra. Rafaela Rezende,16,1B,5.8,97
-169,Dante Costela,14,2B,1.2,77
-170,João Guilherme Aragão,15,1A,8.1,72
-171,Isis Novaes,15,1A,0.4,53
-172,Yasmin Siqueira,17,2B,7.2,88
-173,Stephany Nogueira,14,3B,5.1,73
-174,Sr. Rafael Cavalcante,15,1A,8.8,79
-175,Dra. Lunna Lima,14,2B,8.1,79
-176,Srta. Laura Araújo,15,3A,6.8,66
-177,Sr. Lucas Gabriel Correia,15,3A,4.6,93
-178,Lucas Aparecida,14,2A,0.4,81
-179,Lorenzo Vargas,15,2A,9.8,59
-180,Dr. Mateus Almeida,15,1B,8.8,78
-181,Ravi Moura,16,3A,1.1,89
-182,Davi Miguel Moraes,15,1B,8.3,80
-183,Henry Gabriel Castro,17,1A,9.7,55
-184,Luigi Melo,16,3B,9.6,94
-185,Vitor Hugo Santos,15,1B,3.2,89
-186,Olivia Marques,14,2B,7.6,82
-187,João Pedro Castro,14,1B,4.5,90
-188,Davi Luiz Barbosa,15,3A,5.8,67
-189,Marcos Vinicius Garcia,16,2A,5.5,98
-190,Dante Vasconcelos,17,2B,2.3,80
-191,Maria Vitória Macedo,15,3A,6.2,64
-192,Dra. Lunna Ribeiro,17,3B,8.0,99
-193,Renan da Conceição,17,3A,0.8,79
-194,Fernando Teixeira,15,2B,2.6,100
-195,Sr. João Guilherme Marques,14,2A,0.2,91
-196,Dr. Leandro Cardoso,17,1B,6.7,83
-197,Ana Liz Viana,14,1B,7.3,89
-198,Catarina Aparecida,16,1B,1.7,97
-199,Sr. Alexandre Sales,16,1B,2.6,51
-200,Davi Lucca Vargas,17,2B,3.8,80
-201,Zoe Leão,14,3A,3.1,53
-202,Augusto Carvalho,14,2B,4.0,76
-203,Arthur Miguel Sales,14,2A,4.5,64
-204,Felipe Rezende,16,3A,8.4,82
-205,Melina Vasconcelos,16,3A,7.9,72
-206,Ravi da Mata,15,3A,0.7,66
-207,Ryan Ribeiro,17,2B,1.8,60
-208,Sr. Isaac Pinto,15,1A,1.2,91
-209,Gabrielly Correia,16,1B,9.9,68
-210,Julia Mendonça,15,2B,4.2,62
-211,Carlos Eduardo Nunes,15,3A,4.8,58
-212,Maria Luísa da Conceição,14,3A,4.0,79
-213,Yan Lima,17,1B,6.3,51
-214,Sr. Henrique Câmara,17,2A,4.5,92
-215,Sr. José Novaes,17,2B,6.9,82
-216,Sra. Maysa Rocha,16,3A,8.0,77
-217,Murilo Carvalho,14,2A,4.4,79
-218,Raul Jesus,14,3A,1.2,56
-219,Kaique Ferreira,14,2B,0.1,90
-220,Julia Siqueira,15,2B,6.8,98
-221,Ravy Silva,14,2A,5.4,96
-222,Ana Luiza Cardoso,17,2B,5.5,63
-223,Laís Freitas,15,1A,1.3,53
-224,Maria Clara Machado,16,1B,7.8,56
-225,Sra. Ester da Conceição,14,1B,2.6,63
-226,Guilherme Martins,17,2B,8.2,89
-227,Larissa Nogueira,15,3B,5.4,56
-228,Ágatha Moreira,17,2A,2.8,99
-229,Alexandre Moreira,14,2A,5.6,52
-230,Elisa Barbosa,16,3B,8.6,85
-231,Paulo da Costa,14,1B,6.7,55
-232,Maria Laura Pereira,14,2B,5.2,55
-233,Maria Helena Monteiro,17,1A,8.5,77
-234,Davi Miguel Fogaça,16,1B,2.5,85
-235,Sra. Ana Carolina Sousa,15,3A,6.1,71
-236,Caleb Machado,16,1B,5.0,58
-237,Lucas Gabriel Fernandes,16,1A,6.3,61
-238,Kevin Duarte,16,1B,5.9,86
-239,Dra. Olivia Rezende,15,1A,3.3,88
-240,Juliana Novaes,17,3B,4.6,59
-241,Isabelly Barros,15,3B,6.4,65
-242,Bruno Siqueira,14,2B,8.8,91
-243,Bianca Duarte,15,3B,9.7,62
-244,Alana Silva,15,3B,4.0,56
-245,Bryan Oliveira,17,1A,4.4,65
-246,Sarah Aragão,14,2B,8.0,83
-247,Larissa Azevedo,17,1A,1.9,52
-248,Hadassa Cirino,17,3A,9.6,78
-249,Srta. Melina Vasconcelos,16,1B,9.2,89
-250,Helena Casa Grande,14,2A,0.4,87
-251,Bruno das Neves,15,2B,6.9,64
-252,Pedro Cunha,17,3B,7.5,81
-253,Davi Lucas Barbosa,15,2A,1.0,73
-254,Sra. Maysa Viana,15,2B,9.1,81
-255,Cauã Rodrigues,14,1B,8.8,72
-256,Daniel Marques,15,1A,2.7,91
-257,Sara Castro,17,3A,0.8,74
-258,Isabel Siqueira,16,2A,8.4,100
-259,Henry Gabriel Ribeiro,16,2A,8.5,81
-260,Bárbara Aragão,15,1B,0.4,59
-261,Maria Vitória Aparecida,15,1A,9.1,85
-262,Léo Carvalho,14,1A,4.5,66
-263,Guilherme Garcia,17,2A,4.6,80
-264,Dra. Ana Beatriz Barros,16,2B,0.4,61
-265,Ana Vitória Araújo,17,1A,8.8,89
-266,Lavínia Souza,14,3B,0.9,90
-267,Luiz Felipe Barbosa,17,3A,2.0,94
-268,Arthur Gabriel Brito,14,1A,0.5,50
-269,Yasmin da Paz,14,3B,9.3,77
-270,Julia Nogueira,14,2A,5.1,52
-271,Jade Lopes,15,3A,5.1,75
-272,Olívia Araújo,17,1B,5.3,100
-273,Srta. Maysa Pereira,14,2B,9.0,80
-274,Laís Nascimento,17,1B,3.4,83
-275,Lara da Conceição,17,2A,4.1,63
-276,Juan Lima,14,2A,1.0,94
-277,Otto Campos,14,2A,8.7,99
-278,Srta. Eloah Campos,17,2A,7.9,78
-279,Cecília Rezende,15,3A,8.7,73
-280,Agatha Sales,15,2B,6.4,92
-281,Ana Sophia da Rosa,16,2B,1.7,93
-282,Dra. Maria Cecília Cavalcanti,15,2A,3.9,78
-283,Isabela da Costa,16,3B,4.6,63
-284,Mirella Mendes,16,2B,3.0,60
-285,Diego Sales,14,1B,9.1,85
-286,Sra. Ana Lívia da Luz,16,3A,1.9,63
-287,Marcela Alves,17,2A,9.3,61
-288,Ana Beatriz Pereira,17,3A,7.1,63
-289,Juan Andrade,16,1A,7.7,79
-290,Dra. Sara Pinto,15,2B,0.7,84
-291,Augusto Nogueira,14,2A,7.9,74
-292,Maria Helena da Cruz,14,2A,3.4,95
-293,Ana Luiza Dias,16,1A,5.5,75
-294,Fernando Porto,17,2A,10.0,50
-295,Elisa Vargas,14,2B,0.2,89
-296,Dra. Mariah da Mata,14,3B,7.8,79
-297,Erick Cunha,16,2A,0.3,83
-298,Vitória Nunes,14,2B,0.1,52
-299,Cauã Duarte,17,1B,4.7,92
-300,Eduardo Barbosa,14,1A,5.2,63
-301,Dra. Nina Barbosa,17,2B,1.1,71
-302,Joana Ferreira,16,1B,3.2,67
-303,Elisa Moreira,16,2A,8.7,82
-304,Apollo Carvalho,14,1B,6.3,75
-305,Sra. Ana Lívia da Rocha,17,2A,9.6,97
-306,Enzo Albuquerque,17,3B,0.1,87
-307,Sra. Lara Garcia,16,3B,1.0,89
-308,Mariana Vargas,16,1B,7.1,100
-309,Srta. Maria da Mota,16,2A,7.8,51
-310,Breno Albuquerque,15,2A,6.7,61
-311,Miguel Moura,17,1B,2.2,72
-312,João Fonseca,14,1A,0.4,77
-313,Benjamin Albuquerque,14,2B,8.9,71
-314,Vitor Hugo Machado,14,1B,1.0,65
-315,Emilly Aragão,17,3B,9.5,80
-316,Isabelly Correia,16,2B,9.9,68
-317,Larissa Aragão,14,1A,7.2,88
-318,Carlos Eduardo Rocha,17,1B,7.5,68
-319,Kaique Nascimento,15,1B,0.0,55
-320,Ana Julia Garcia,14,1B,5.4,72
-321,Juliana da Costa,17,1A,3.8,95
-322,Miguel Teixeira,17,2B,4.2,62
-323,Francisco Andrade,17,3B,5.2,71
-324,Diogo Albuquerque,15,3B,8.2,83
-325,Aylla Vieira,17,3B,7.3,50
-326,Isabel Silva,16,2B,4.9,57
-327,Davi Luiz Lopes,16,1B,1.5,88
-328,Heitor Souza,14,2B,3.9,69
-329,Dante Melo,15,3B,5.2,97
-330,Théo Nunes,14,3B,8.8,98
-331,Srta. Ana Vitória Almeida,16,1B,7.1,98
-332,Agatha das Neves,17,3B,3.8,81
-333,Gustavo Henrique Guerra,17,2A,5.9,71
-334,Sra. Juliana Rios,17,1B,7.9,60
-335,Dr. Nathan Pires,17,3B,5.0,55
-336,Dra. Lara Silveira,16,1A,7.6,93
-337,Murilo Vasconcelos,17,2A,5.8,85
-338,Mateus Cirino,15,3A,8.6,59
-339,Ísis Sampaio,15,1A,7.5,57
-340,Rael Fonseca,14,3A,0.7,67
-341,Aurora Costa,14,3B,7.5,92
-342,Eloah Pastor,17,2A,4.7,77
-343,Pietra Silveira,15,1B,1.7,94
-344,Léo Ribeiro,14,2B,1.3,72
-345,Isabela Sousa,14,1A,8.3,70
-346,Maria Isis Sousa,16,1B,5.7,75
-347,Isaque das Neves,14,3A,6.2,97
-348,Sra. Raquel Ferreira,14,1A,8.7,100
-349,Luiz Miguel Albuquerque,14,2A,3.6,90
-350,Matteo Aragão,14,1A,6.0,72
-351,Sr. Calebe Novais,14,2B,6.2,69
-352,Camila Albuquerque,14,3B,7.8,80
-353,Dante Aparecida,16,2A,7.0,84
-354,Maria Clara Vasconcelos,14,2B,6.3,98
-355,Mariana Sales,16,1A,8.6,98
-356,Nina da Cunha,15,1A,2.1,79
-357,Luiza Rios,14,2B,1.7,61
-358,Felipe Moraes,16,1A,9.7,77
-359,Mariane Rocha,16,3A,0.9,77
-360,Isaque da Mota,17,2B,2.8,57
-361,Sr. Raul Caldeira,17,2B,7.0,100
-362,Antonella Viana,14,1B,3.2,82
-363,Agatha Ramos,15,3B,3.1,97
-364,Sra. Lunna Correia,14,3A,4.2,72
-365,Agatha Pastor,15,2B,3.4,61
-366,Sr. Raul Sampaio,17,3B,8.2,83
-367,Gael Henrique das Neves,17,2A,8.3,59
-368,Dr. Kaique Azevedo,17,1A,1.3,51
-369,Srta. Lavínia Aragão,17,1A,6.3,55
-370,Dra. Maria Julia Siqueira,17,3B,8.6,65
-371,João Pedro Novais,15,1B,8.1,51
-372,Luana Santos,14,1B,5.5,80
-373,Dra. Catarina Nunes,16,1B,6.1,99
-374,Luan Nunes,16,3B,4.7,79
-375,Maria Júlia Pacheco,14,1B,7.1,69
-376,Yago Nogueira,17,1B,7.9,63
-377,Alice Fogaça,17,3B,7.2,69
-378,Sr. Luiz Otávio Aparecida,17,1A,0.5,84
-379,Davi Viana,15,1B,2.4,94
-380,Thiago Teixeira,16,1A,0.4,54
-381,Mathias Novais,17,2B,1.8,82
-382,Matheus Monteiro,16,2B,1.9,85
-383,Pedro Lucas da Conceição,15,2A,9.2,79
-384,Isaque Monteiro,16,3A,0.2,50
-385,Antônio Pires,14,3A,9.4,90
-386,Ravy Moreira,16,3B,5.0,62
-387,Ana Beatriz Pereira,14,1A,2.4,91
-388,Heitor Guerra,17,3A,9.1,72
-389,Noah Câmara,16,1B,6.6,95
-390,Ísis Novaes,17,2A,0.7,50
-391,Alexandre da Rocha,17,2A,9.8,82
-392,Heitor Duarte,14,3B,8.1,72
-393,Julia Costela,15,3B,1.5,51
-394,Henry Gabriel Rodrigues,15,1B,7.9,64
-395,Eloah Souza,14,3B,3.6,70
-396,Maysa Nogueira,15,1B,7.2,76
-397,Francisco Guerra,16,1A,4.1,89
-398,Enzo Gabriel Rodrigues,15,1B,0.7,62
-399,Eduarda Melo,15,1A,7.8,72
-400,Mirella Sá,14,2B,1.8,93
-401,Leandro Brito,16,1B,8.4,70
-402,Dr. Antônio da Rocha,14,2A,8.4,100
-403,Luiz Felipe Oliveira,15,2B,4.4,65
-404,Valentina Teixeira,15,2B,0.1,56
-405,Sarah da Conceição,15,3A,1.9,88
-406,Laís Castro,14,2A,1.5,84
-407,Zoe da Paz,14,3A,5.2,50
-408,Sr. Enzo Gabriel Macedo,14,3B,7.5,50
-409,Rafael Souza,15,1B,8.0,79
-410,Clara Dias,17,1A,9.0,77
-411,Dr. Carlos Eduardo Mendonça,15,2B,3.7,63
-412,Dr. Pedro Costa,14,3B,6.7,70
-413,Dra. Maria Albuquerque,15,2B,3.3,57
-414,Théo Ferreira,17,3B,5.0,98
-415,Luara Peixoto,15,3B,4.7,72
-416,Mathias Monteiro,17,3A,4.5,84
-417,Dr. Benjamim Barbosa,15,1A,6.7,94
-418,Calebe Costela,16,2B,7.8,95
-419,Davi Miguel Vargas,17,2A,3.1,53
-420,Bianca da Cunha,14,3B,7.5,97
-421,Bella Vasconcelos,17,1B,1.3,57
-422,Eloá Borges,14,2B,7.3,89
-423,Heitor Câmara,16,3A,9.5,73
-424,Emanuelly Pimenta,15,3B,8.9,83
-425,Sra. Helena Duarte,17,2B,8.9,50
-426,Ana Cecília Rios,17,3A,7.4,50
-427,Dra. Stella Borges,16,3B,1.9,83
-428,Maria Isis Rocha,15,2B,8.1,94
-429,Théo Moraes,16,2A,1.6,62
-430,Dr. João Gabriel Costa,16,2B,7.2,58
-431,Ana Cecília Martins,17,2A,2.7,68
-432,Anna Liz Pinto,16,1A,4.0,72
-433,Sara Rios,17,2A,5.1,72
-434,Srta. Kamilly Porto,15,3A,8.5,99
-435,Caleb Borges,17,3A,7.1,82
-436,Davi Luiz Gomes,14,2B,6.6,71
-437,Srta. Melissa Pereira,17,3A,6.6,98
-438,Apollo Farias,17,3B,5.2,82
-439,João Pedro Vasconcelos,15,1A,6.3,64
-440,Guilherme Farias,15,3A,1.8,95
-441,Brayan Viana,14,2A,7.2,71
-442,Olivia Novais,14,1A,9.2,85
-443,Marcela Sousa,17,3B,8.6,95
-444,Emilly Vieira,14,2B,6.7,75
-445,Cecilia Casa Grande,14,2A,4.7,67
-446,Maria Cecília Pastor,17,2B,8.7,96
-447,Maria Flor Lopes,16,1B,1.3,85
-448,Enzo Gabriel Santos,17,2A,8.2,85
-449,Thomas Caldeira,17,1A,7.6,87
-450,Vitor Gabriel Cassiano,15,1B,3.1,63
-451,Luiz Otávio Brito,15,3B,9.9,98
-452,Nina Pires,17,1A,1.3,52
-453,Maria Isis Cavalcante,14,2B,0.7,58
-454,Ana da Mota,17,3B,4.2,67
-455,Ana Fogaça,14,1A,5.9,61
-456,Ana Carolina Costela,15,3B,8.9,54
-457,Hellena Correia,16,3A,7.9,99
-458,Alana Martins,14,3B,2.3,85
-459,Asafe Marques,16,3B,8.2,67
-460,Maria Sophia Santos,14,1A,1.3,69
-461,Maria Isis Pimenta,14,1B,8.2,64
-462,Maria Eduarda Monteiro,17,3A,0.3,88
-463,Catarina Nogueira,16,2A,2.7,72
-464,Maria Sophia Melo,16,2B,1.1,94
-465,Theo Peixoto,14,1A,8.8,67
-466,Raul da Cruz,14,2A,1.1,100
-467,Ana Laura Melo,14,1A,7.7,54
-468,Carlos Eduardo Sá,14,3B,1.4,56
-469,Ian Cassiano,15,3B,3.8,90
-470,Henry Cavalcante,14,3A,6.3,56
-471,Gael Marques,14,2B,5.7,61
-472,Emilly Fernandes,17,2B,2.9,80
-473,Benjamim Siqueira,16,3A,6.6,53
-474,Josué Casa Grande,17,3A,7.0,85
-475,Ana Liz da Paz,14,3B,0.7,91
-476,Aurora Rodrigues,14,1B,9.6,79
-477,Oliver da Costa,17,1A,5.2,99
-478,Davi Guerra,16,1B,8.9,97
-479,Rafaela Correia,16,3B,2.1,86
-480,Alexia Azevedo,16,1A,2.8,99
-481,Pietra Mendonça,15,3A,7.8,99
-482,Sr. Antony Fogaça,14,1B,0.2,82
-483,Otto Novais,16,1A,2.3,67
-484,Yan Silveira,16,1A,9.4,73
-485,José Correia,15,1A,3.0,82
-486,Maria Clara Cunha,17,3A,0.5,69
-487,Arthur Abreu,17,1B,3.6,87
-488,Lívia Pereira,16,3B,0.7,85
-489,Ágatha Farias,14,2A,4.6,83
-490,Caio Montenegro,16,3B,2.9,65
-491,Luiz Felipe Santos,14,2B,9.1,72
-492,Noah Leão,15,3A,1.1,66
-493,Dra. Isabelly Vieira,16,3B,4.7,60
-494,Rafael Pimenta,16,1B,4.2,86
-495,Alexia Ferreira,17,2B,5.2,79
-496,Henrique Garcia,17,2B,8.5,68
-497,Henry Gabriel Silveira,17,3A,7.8,90
-498,Ayla da Paz,15,2A,4.7,62
-499,Dr. Fernando Pereira,15,1B,1.1,70
-500,Sr. André Santos,17,1B,0.9,84
-501,Larissa Araújo,14,1B,4.2,93
-502,Carlos Eduardo Mendonça,16,3A,6.0,86
-503,Augusto Campos,17,2A,9.3,97
-504,Bella Fernandes,17,2A,7.9,77
-505,Sr. Enzo Peixoto,17,2B,1.0,79
-506,Maria Lima,15,2B,3.4,69
-507,Thomas Ramos,17,3A,2.0,60
-508,Luísa Brito,15,3B,2.1,72
-509,Júlia Borges,15,2B,6.9,63
-510,Dr. Benjamin Melo,15,2B,3.3,67
-511,Theo Vasconcelos,14,3B,2.9,65
-512,Anthony Gabriel Correia,17,3B,5.1,88
-513,Dra. Júlia Vargas,17,2B,8.7,71
-514,Isabel da Costa,15,1A,2.5,91
-515,Rael da Cunha,14,2A,3.0,87
-516,Maria Liz Peixoto,14,1A,2.3,58
-517,Nicole Rocha,16,3A,1.3,64
-518,Isadora Farias,14,3B,0.2,96
-519,Yago da Luz,14,3A,5.0,97
-520,Sr. Luan da Mota,15,3B,2.1,97
-521,Lívia Brito,17,2B,1.4,69
-522,Matteo Siqueira,17,3A,4.3,75
-523,Gael Pinto,15,2B,4.7,100
-524,Henry Gonçalves,17,2A,3.9,77
-525,Srta. Luna Rios,15,3A,8.7,74
-526,Sofia Porto,14,2B,9.8,87
-527,Vicente Guerra,17,1B,0.1,86
-528,Kamilly Camargo,15,2A,5.0,83
-529,Josué Martins,17,2A,9.4,76
-530,Ana Clara Moraes,15,2B,3.3,81
-531,João Pedro Porto,14,1B,7.3,77
-532,Lucca Costa,16,3B,3.7,94
-533,Maria Vitória Gonçalves,14,1A,5.7,63
-534,Dr. Eduardo Costa,16,1A,0.7,75
-535,Luana Novaes,15,2A,0.9,66
-536,Milena da Costa,16,1B,7.3,89
-537,Dr. Léo Montenegro,15,1A,1.0,63
-538,Ana Beatriz Almeida,14,2A,8.5,65
-539,Sr. Gabriel Fonseca,15,3B,3.1,84
-540,Dr. Bryan Sá,17,2A,8.6,68
-541,Maria Julia Mendes,15,1B,6.3,89
-542,Luara Lima,15,2A,3.0,69
-543,Ana Laura Costa,15,1B,7.3,69
-544,Danilo da Conceição,17,2A,4.9,51
-545,Srta. Cecília Pereira,16,2A,6.6,72
-546,Josué da Rosa,16,2A,2.1,96
-547,Alana das Neves,14,2B,2.2,54
-548,Anthony da Conceição,15,2A,4.4,81
-549,Valentina Leão,17,1B,8.9,80
-550,Luísa Fonseca,16,3B,8.2,84
-551,Heloisa Cunha,15,2B,9.2,79
-552,Srta. Heloísa da Mata,14,1A,2.1,70
-553,Caleb Rezende,17,3A,6.9,70
-554,Mateus Siqueira,15,3B,4.4,50
-555,Milena Castro,14,1B,2.1,84
-556,Rhavi Azevedo,16,3A,0.1,72
-557,Eloá Nascimento,17,3A,2.8,72
-558,Sr. Dante Sales,16,2B,8.6,61
-559,Luigi Nascimento,15,3A,1.5,72
-560,Maria Helena Rodrigues,14,3B,4.4,91
-561,Dra. Isabella da Mota,15,3A,1.6,100
-562,Dr. Mateus Mendonça,17,2A,7.9,65
-563,Davi Miguel Campos,15,2B,1.6,84
-564,Maria Laura da Rocha,15,3A,4.3,60
-565,Stella Santos,15,3B,2.4,98
-566,Heloísa Alves,15,1A,3.1,63
-567,Kevin Cassiano,14,1B,3.3,56
-568,Elisa Sales,17,1B,5.7,86
-569,Diogo da Rocha,16,1A,2.6,66
-570,Luiz Henrique Ferreira,14,1B,7.5,54
-571,Isaac Garcia,15,1B,0.0,61
-572,Ana Luiza Guerra,17,1A,8.7,61
-573,Anthony Gabriel Abreu,14,3A,0.3,83
-574,Luiz Fernando Moura,14,2B,2.9,76
-575,Antônio Mendonça,14,2A,3.0,80
-576,Luna Guerra,16,2A,4.0,70
-577,Bryan Garcia,14,2A,4.8,60
-578,Joana Monteiro,15,3B,2.7,72
-579,José Pedro da Luz,14,2A,2.0,56
-580,Sra. Alícia Sales,15,1B,3.9,66
-581,Srta. Emanuelly Souza,16,2B,0.8,93
-582,Agatha Sales,14,1A,5.5,100
-583,Juliana Alves,16,1A,9.8,63
-584,Marcela Ribeiro,15,1B,6.4,58
-585,Mirella Siqueira,17,2B,1.7,67
-586,Srta. Sabrina Nogueira,16,1A,3.6,64
-587,Nicole Azevedo,14,2B,8.1,97
-588,Ian Vargas,15,2B,8.5,63
-589,Kaique Mendonça,17,3B,2.5,58
-590,Bernardo Nogueira,15,3B,9.1,71
-591,Luara Barbosa,17,3B,0.1,98
-592,Ana Lívia Rocha,15,2B,7.8,66
-593,Kevin da Rosa,16,3B,4.0,77
-594,Bianca Andrade,17,1A,6.1,73
-595,Ágatha Andrade,14,3B,3.3,81
-596,Vitor Hugo Sá,14,3B,2.4,93
-597,Amanda Barbosa,16,2B,3.2,83
-598,Melissa Macedo,16,2A,4.3,70
-599,Dr. Henry Rodrigues,14,2A,3.9,57
-600,Clara Marques,15,2B,2.9,62
-601,Stephany Lima,17,3A,5.3,62
-602,Eloá Rezende,16,1B,7.1,70
-603,Antônio Pastor,16,1A,7.9,58
-604,Caroline Santos,17,2B,0.4,70
-605,Ravi Lucca Souza,14,3A,6.0,74
-606,Paulo Peixoto,14,3B,9.7,68
-607,Maria Luiza Borges,14,2A,0.9,53
-608,Aylla das Neves,15,2A,2.4,93
-609,Srta. Manuela Andrade,16,2B,6.8,91
-610,Maria Cecília da Mata,17,1A,9.1,60
-611,Sr. Benjamim Siqueira,15,3B,2.8,97
-612,Dom Castro,14,3A,1.0,55
-613,Dra. Pietra da Rosa,15,3A,1.3,86
-614,Sr. Calebe Freitas,17,2A,10.0,100
-615,Gabrielly Vargas,14,3B,5.3,96
-616,Stephany Dias,17,1A,3.7,76
-617,Gael Silveira,17,3B,1.8,57
-618,Jade Souza,16,2A,8.1,73
-619,Yasmin da Cunha,16,1B,3.8,94
-620,Manuela Fogaça,15,2B,3.0,53
-621,Helena da Cunha,17,3B,7.6,82
-622,Hadassa Pimenta,14,2B,1.4,100
-623,Joana Almeida,15,2B,4.5,87
-624,Alexandre Jesus,14,2B,4.8,58
-625,Mirella Porto,17,1A,1.8,82
-626,Júlia Duarte,16,2B,0.1,100
-627,Lucas Gabriel da Paz,14,1B,0.2,92
-628,Maria Laura Guerra,17,2A,2.0,62
-629,Sr. João Lucas Siqueira,15,2B,0.0,94
-630,Luigi Pacheco,17,3A,4.0,55
-631,Emanuel Aragão,15,1B,9.9,52
-632,Milena Carvalho,14,2A,5.5,50
-633,José Rocha,16,2A,9.6,92
-634,Catarina Rodrigues,14,1B,1.6,64
-635,Letícia Novais,14,1B,1.9,77
-636,Pedro Lucas Cirino,15,3B,8.7,97
-637,Benjamin Pastor,16,2B,3.6,82
-638,Sr. Benicio Souza,16,2B,0.8,73
-639,Clara Novaes,16,2B,1.3,92
-640,João Lucas Lima,17,1A,6.9,97
-641,Luiz Miguel Pastor,16,1A,2.6,89
-642,Clara Aragão,14,3B,5.6,96
-643,Isabella Casa Grande,14,2B,8.0,89
-644,Eloah Aragão,17,1A,3.5,55
-645,Henry Vasconcelos,16,3A,2.7,63
-646,Yago Sá,14,3B,3.8,63
-647,Gael Henrique Rocha,14,2B,8.3,71
-648,Luiz Felipe Sampaio,17,1B,6.2,57
-649,Joana Moreira,15,2A,8.1,79
-650,Jade Melo,17,1B,5.7,69
-651,Valentim Pimenta,16,1B,6.2,88
-652,Dr. Ryan Ribeiro,15,3A,8.8,90
-653,Thales Leão,14,1B,7.6,99
-654,Esther Camargo,17,3B,3.0,69
-655,Pedro Lucas Aragão,14,1A,8.0,88
-656,Mathias Aparecida,17,2A,9.3,84
-657,Pedro Barbosa,16,3A,9.5,91
-658,Sra. Ester Nogueira,17,1A,9.0,69
-659,Renan Nogueira,15,3A,8.9,68
-660,Maria Isis Vieira,14,2A,0.2,55
-661,Nina Farias,16,3A,0.4,57
-662,Enzo Gabriel Guerra,16,3A,0.9,74
-663,Srta. Melissa Aparecida,15,3A,0.1,71
-664,Dr. Benjamim Nogueira,16,2B,1.9,69
-665,Carlos Eduardo Souza,14,3A,8.6,100
-666,Sophia Araújo,15,3B,7.0,50
-667,Isabel Moreira,17,3B,6.2,81
-668,Maria Liz Abreu,17,1A,3.6,82
-669,Dra. Ana Carolina Silveira,17,3B,8.9,88
-670,Bruno Alves,17,1B,7.4,93
-671,Manuella Melo,16,3A,0.7,85
-672,Davi Abreu,16,1A,8.4,67
-673,Sr. Vitor Hugo Peixoto,17,1B,6.8,73
-674,Maria Julia Pinto,16,2A,7.6,83
-675,Sr. Mateus Almeida,14,3B,9.7,89
-676,Ester Guerra,14,1A,5.0,71
-677,Maria Brito,14,1A,7.6,75
-678,Valentina Campos,17,1B,9.2,79
-679,Gael Vargas,17,1B,0.3,66
-680,Luna da Rosa,16,3B,6.1,91
-681,Arthur Pires,17,1A,5.6,72
-682,Juan Cavalcante,15,2B,3.7,64
-683,Sr. Otávio da Cruz,15,1B,1.0,66
-684,Hadassa Rocha,14,3A,4.9,100
-685,Pedro Miguel Leão,15,2A,8.2,52
-686,Maria Fernanda Sousa,17,2A,4.1,71
-687,Joana Melo,17,3A,5.8,52
-688,Ana Liz Moura,16,3B,7.9,64
-689,Srta. Ana Cecília Ribeiro,15,1A,1.7,78
-690,Maria Júlia Cardoso,17,1B,1.1,87
-691,Luigi Pereira,17,1A,4.2,94
-692,Dr. João Pedro Siqueira,16,2A,9.2,88
-693,Josué Andrade,15,3B,1.2,78
-694,Isis Silva,14,3A,8.6,51
-695,Caleb Mendes,14,1B,3.5,65
-696,Danilo da Paz,15,2B,8.2,87
-697,Rafael Aparecida,17,3B,1.3,51
-698,Valentim Monteiro,16,2A,2.8,60
-699,Sara da Cruz,16,1A,4.8,97
-700,Dra. Ana da Rocha,16,3B,8.0,73
-701,Ian Araújo,15,2A,3.5,82
-702,Juan da Rocha,14,3A,0.2,60
-703,Nicole Azevedo,14,3B,6.2,74
-704,Lívia Pinto,16,2A,0.7,97
-705,Sara Sá,15,2B,1.9,97
-706,Bernardo Sá,15,2A,9.7,58
-707,Bianca Carvalho,17,1A,9.2,78
-708,Cecilia Martins,17,3A,4.0,53
-709,Yago Rios,16,2A,5.0,68
-710,Calebe Cavalcante,14,1A,7.8,89
-711,Carolina Sales,17,2A,5.9,57
-712,Pietro Ribeiro,14,2A,2.9,73
-713,Dr. Calebe Marques,14,3B,1.9,95
-714,Dra. Ana Beatriz Gomes,14,2A,9.1,90
-715,Bruno Azevedo,17,3B,4.5,68
-716,Theo Vasconcelos,14,2B,4.4,52
-717,Bento das Neves,15,1A,8.4,58
-718,Sr. Arthur Miguel Camargo,17,1A,9.3,61
-719,Vitor Hugo Souza,15,3B,8.6,70
-720,Nina Moraes,15,3A,5.1,92
-721,Srta. Isabel Nunes,15,1B,1.2,80
-722,Lavínia Freitas,15,3A,9.4,51
-723,Rafaela das Neves,15,3B,5.2,79
-724,Lívia da Mata,17,3A,0.4,94
-725,Alícia Novais,14,1B,8.5,70
-726,Bento Cardoso,14,3A,2.5,63
-727,Alana Souza,17,2A,2.0,76
-728,Ana Julia Monteiro,17,3A,0.6,56
-729,Ana Pinto,16,2B,1.1,57
-730,João Guilherme Sousa,17,2A,8.4,52
-731,Camila Azevedo,15,2A,1.7,57
-732,Dr. Raul Rocha,16,2B,1.6,51
-733,Dr. Rafael Montenegro,16,3B,3.9,52
-734,Maria Laura Santos,15,2B,6.3,70
-735,Thales da Cruz,14,3A,5.0,100
-736,Sra. Rebeca Garcia,17,3B,0.4,69
-737,Henry Gabriel Barbosa,14,2B,6.4,51
-738,Maysa Fogaça,14,2B,6.6,64
-739,Ana Vitória Cavalcanti,15,2B,8.2,76
-740,Davi Miguel da Paz,15,2B,3.0,96
-741,Otto Pires,17,2A,3.3,94
-742,Anthony Gabriel Aragão,14,2A,8.5,99
-743,Dr. João Vitor Albuquerque,16,1B,8.5,66
-744,Stephany Correia,15,3A,3.4,96
-745,Liz Pires,16,2A,5.0,89
-746,Nicolas Jesus,17,3A,7.9,88
-747,Vitória Teixeira,17,3A,5.0,55
-748,Gael da Luz,15,3A,6.7,79
-749,Srta. Larissa Vasconcelos,15,1B,3.3,61
-750,Sra. Luiza Novais,15,1B,4.3,88
-751,Davi Lucas Alves,17,1B,8.2,69
-752,Calebe Moreira,16,2A,9.2,69
-753,Eduarda Dias,17,2B,4.3,58
-754,Anna Liz Machado,16,1A,2.4,74
-755,Enzo Gabriel Farias,14,3B,9.8,90
-756,Davi Lucca Araújo,15,2B,0.8,77
-757,Dr. João Guilherme Ribeiro,14,1A,5.4,99
-758,Mathias Viana,16,3A,3.3,89
-759,Hellena Novais,16,2A,3.0,54
-760,Isabela Martins,14,2A,9.3,79
-761,Luiz Henrique Alves,17,3B,5.5,66
-762,Calebe da Mata,14,2B,6.2,53
-763,Sr. Felipe Borges,16,3B,6.6,87
-764,Henry Abreu,14,1A,3.3,98
-765,Valentina Costa,15,3B,7.8,81
-766,Davi Lucca Casa Grande,15,3B,5.1,99
-767,Maria Isis Cassiano,14,1A,7.1,91
-768,Caleb Pastor,14,1B,2.4,99
-769,Pedro Lucas Sales,16,1A,9.8,82
-770,Dr. Arthur Miguel Albuquerque,17,1A,4.5,87
-771,Davi Lucca Andrade,16,1A,5.7,97
-772,Isabel Montenegro,17,3B,7.9,71
-773,Srta. Marcela Guerra,14,1A,0.9,61
-774,Davi Marques,16,2A,4.3,90
-775,João Lucas Pimenta,16,1A,7.8,78
-776,Oliver Almeida,17,2B,4.9,83
-777,Carlos Eduardo Duarte,17,2B,1.4,74
-778,Bruno Andrade,15,3A,2.2,99
-779,Zoe Montenegro,15,1A,7.6,99
-780,Bárbara Cunha,16,1B,2.7,75
-781,Renan Santos,17,3A,6.0,52
-782,Allana da Cruz,16,1A,6.5,60
-783,Ana Júlia Castro,14,2B,3.7,73
-784,Matteo Novais,14,1A,0.3,85
-785,Alícia Mendonça,16,2A,0.4,76
-786,Jade Borges,14,3B,5.0,70
-787,Gabriel Ramos,15,3A,3.3,65
-788,Dra. Ísis Sá,14,1A,2.8,58
-789,Srta. Helena Barbosa,14,1B,1.9,80
-790,Laís Rios,16,3A,6.6,100
-791,Ana Carolina Borges,15,1A,0.3,54
-792,Raul da Rocha,16,2A,4.4,76
-793,Dr. Vicente Nunes,16,3B,1.8,57
-794,Kevin Sá,17,3A,4.8,77
-795,Nina Gonçalves,16,2A,4.1,57
-796,Isabelly Rezende,14,1A,2.3,79
-797,Leonardo Carvalho,16,2B,2.3,55
-798,Brayan Vieira,15,3B,7.7,66
-799,Dr. Leandro Andrade,16,1A,7.4,93
-800,Luara Jesus,15,3B,3.5,100
-801,Lucca da Rocha,17,1B,5.5,63
-802,Gael Ferreira,14,2A,5.3,60
-803,Rafael Borges,15,2B,8.2,50
-804,Pedro Ribeiro,14,2A,1.0,76
-805,Dra. Eloah Santos,17,3A,9.0,95
-806,Antônio Rocha,17,3A,5.0,92
-807,Caroline Novais,15,2B,6.3,87
-808,Maria Fernanda Nunes,16,1A,9.2,80
-809,Luiz Fernando Farias,16,2A,2.6,84
-810,Maria Júlia Fogaça,17,3A,1.5,90
-811,Samuel Moraes,16,3A,5.4,85
-812,Sr. Pietro Teixeira,14,2B,6.3,84
-813,Daniela Marques,14,3B,3.6,84
-814,Sr. Lorenzo Ferreira,14,2B,9.5,50
-815,Dr. Vitor Gabriel Fernandes,17,3A,9.1,90
-816,Srta. Julia Vieira,15,3A,1.3,55
-817,Fernanda Farias,14,2B,2.3,94
-818,Zoe Fernandes,15,1A,1.4,99
-819,Luiza Mendes,14,2B,3.4,98
-820,Bernardo Melo,16,1B,9.4,94
-821,Maitê Camargo,17,3B,7.8,86
-822,Nina Cirino,17,1B,1.1,54
-823,Antony Araújo,15,3B,3.4,92
-824,Natália da Paz,14,3A,7.8,100
-825,Isabela Novaes,14,3A,4.5,94
-826,Gabriela Silveira,17,1A,2.3,81
-827,Beatriz Novaes,17,1A,3.7,53
-828,Allana Fonseca,15,1A,6.7,70
-829,Diogo Lopes,17,2A,5.0,65
-830,Dra. Mariane Macedo,17,2A,6.9,57
-831,Lunna Leão,15,2B,0.8,52
-832,Antonella Fernandes,14,2A,0.6,55
-833,Ana Luiza Macedo,17,3B,2.0,66
-834,Srta. Esther Silveira,17,1B,0.5,59
-835,Isabel Siqueira,17,3B,2.5,89
-836,Pedro Henrique Cardoso,15,3B,8.1,99
-837,Henry Pereira,17,3B,0.1,57
-838,Théo Viana,16,2A,1.4,53
-839,Gael Henrique Pimenta,15,2B,7.5,87
-840,Maya da Mota,16,2A,2.3,78
-841,Maria Isis Monteiro,17,2B,6.7,98
-842,Alexandre Albuquerque,14,1B,2.8,51
-843,Zoe Cavalcanti,16,1A,4.0,60
-844,Sabrina Alves,17,3A,1.5,62
-845,Esther Gonçalves,14,1B,1.2,70
-846,Marcelo Porto,15,3B,8.3,57
-847,Sophie Leão,15,1B,7.6,77
-848,Sr. Rhavi Lopes,14,2B,8.9,51
-849,Caio Pimenta,17,3B,1.0,55
-850,Davi Gonçalves,16,3A,9.3,97
-851,Juliana Peixoto,14,3B,5.8,57
-852,Aurora da Conceição,16,2A,3.5,64
-853,Lucas da Mata,16,2B,9.1,72
-854,Maria Alice Costa,16,2A,4.6,86
-855,Luigi Andrade,17,3B,6.9,52
-856,Alexandre Castro,16,1A,4.9,94
-857,Dr. Antony Pinto,14,3A,7.8,95
-858,João Guilherme Teixeira,16,2B,0.8,80
-859,Sofia Cirino,15,1B,7.4,64
-860,Sabrina Brito,15,2A,5.0,50
-861,Juliana da Mota,14,1A,4.3,56
-862,Rafael Lopes,17,3A,2.9,58
-863,Gustavo Casa Grande,14,2B,8.0,57
-864,Sra. Allana Sousa,14,1A,8.2,83
-865,Yago da Conceição,15,2B,1.5,55
-866,Fernanda Costa,15,2A,7.6,82
-867,Sophie Aragão,16,2A,4.1,54
-868,João da Rosa,17,3A,3.4,68
-869,Maitê Souza,14,3A,3.9,83
-870,Heloísa Pastor,17,3B,4.8,70
-871,Ana Liz Correia,14,2B,7.1,62
-872,Ana Beatriz da Costa,14,3A,1.1,90
-873,Dr. José Pedro Cassiano,14,2B,3.5,97
-874,Luiz Otávio Câmara,14,1A,4.1,96
-875,Stella Cavalcanti,14,2A,3.4,62
-876,Ana Clara Gonçalves,15,3B,6.3,59
-877,Sra. Ester Oliveira,16,2A,3.0,56
-878,Sr. Davi Lucca Cavalcante,16,2A,8.9,78
-879,Vitor Souza,14,2A,3.1,78
-880,Gael Borges,14,2A,3.3,99
-881,Luiz Miguel Sousa,14,2B,8.4,72
-882,João Guilherme Cavalcanti,17,2B,2.6,92
-883,Beatriz Câmara,17,3A,7.2,90
-884,Valentina Macedo,16,2A,4.6,59
-885,Nathan Campos,17,1A,8.4,99
-886,Ana Sophia Ramos,15,3A,2.6,93
-887,Laís Cavalcante,14,2A,8.3,65
-888,Sr. Pedro Miguel Monteiro,14,2A,5.2,94
-889,Olivia Cavalcanti,14,2A,0.0,69
-890,Yasmin Brito,14,2A,9.7,70
-891,Alana Souza,17,2B,8.0,60
-892,Anna Liz Siqueira,17,3A,0.6,95
-893,Bella Sousa,15,2A,8.0,82
-894,Isabel Santos,16,2B,1.7,78
-895,Antonella Novais,15,2B,6.9,65
-896,Lorenzo Mendonça,14,1A,1.7,70
-897,João Miguel Siqueira,15,2B,9.4,83
-898,Cecília Campos,15,1A,8.6,92
-899,Maria Vitória Moreira,16,2B,0.5,97
-900,Dr. Rael Câmara,15,3A,9.6,74
-901,Dr. Cauê Almeida,14,3B,5.2,92
-902,Clara Costa,15,1B,8.8,74
-903,Brayan Pacheco,16,2A,9.4,55
-904,Srta. Ana Correia,17,1A,7.5,52
-905,Helena Garcia,16,3B,8.1,87
-906,Laura Abreu,15,1A,1.2,51
-907,Luísa Farias,16,1A,9.2,93
-908,Srta. Evelyn Castro,15,1B,9.3,74
-909,Eduarda da Paz,17,2B,7.1,95
-910,Asafe Rezende,15,3B,2.1,51
-911,Manuella Andrade,16,3A,2.6,90
-912,Antônio Guerra,15,1B,3.2,68
-913,Davi Moreira,15,1B,1.6,66
-914,Alice Nunes,16,2A,3.2,94
-915,Dr. Arthur Miguel Pastor,15,1A,2.6,67
-916,Miguel Oliveira,17,3B,5.1,76
-917,Heloísa Brito,16,1A,0.2,50
-918,Ravy Dias,14,3B,0.8,87
-919,Dr. Nicolas Rodrigues,14,3B,5.9,62
-920,Guilherme Ferreira,16,1A,7.3,52
-921,Ana Sophia Moura,16,3B,9.8,55
-922,Théo Ribeiro,14,2B,6.0,51
-923,Maria da Rocha,15,1A,1.4,69
-924,Sr. Gustavo Almeida,14,1B,2.5,75
-925,Isadora Moreira,15,1B,1.9,98
-926,Ana Laura Pastor,17,2A,9.3,83
-927,Sr. Marcos Vinicius Fernandes,15,1B,5.6,71
-928,Bento Fonseca,17,1A,1.3,76
-929,Kamilly Souza,14,1A,10.0,84
-930,Yago Ramos,17,1A,4.3,83
-931,Dr. Diego Ferreira,14,1A,9.1,67
-932,Arthur Miguel Caldeira,14,3A,9.9,91
-933,Dr. Thiago Rezende,14,3A,3.1,92
-934,Luara Fogaça,16,2A,9.4,60
-935,Benjamim Albuquerque,14,3B,2.3,81
-936,Leandro Albuquerque,15,1B,3.1,54
-937,Augusto Alves,16,3A,7.3,76
-938,Aylla Cirino,17,2B,0.6,84
-939,Samuel Camargo,15,2B,8.2,79
-940,Yuri Fernandes,16,1B,1.4,99
-941,Gabriel Fernandes,14,2B,4.8,84
-942,Emilly Brito,15,3B,2.6,88
-943,Dra. Hellena Pinto,16,3A,5.0,68
-944,André Pimenta,16,3A,8.7,52
-945,Levi Gomes,17,2A,6.2,98
-946,Luiza Campos,14,3A,2.8,73
-947,João Miguel Santos,15,1B,1.6,54
-948,Catarina Andrade,14,1A,5.1,86
-949,Ana Laura Azevedo,15,2A,9.4,90
-950,Gael Henrique da Cunha,17,3B,7.2,89
-951,Vitória Leão,17,1B,8.9,86
-952,Nathan Carvalho,16,2A,5.8,53
-953,Kaique Nunes,15,3B,3.6,84
-954,Allana da Costa,14,1A,4.4,75
-955,Eduardo Cassiano,14,2A,5.1,53
-956,Juan Moreira,14,3A,1.8,66
-957,Antônio Marques,15,3A,2.6,60
-958,Srta. Ana Clara Mendes,14,3B,3.2,50
-959,Antonella Dias,15,1A,7.6,68
-960,Kaique Fonseca,15,3B,7.9,92
-961,Otávio Moura,15,2A,5.5,61
-962,Joaquim Farias,16,3A,9.0,87
-963,Zoe Novais,14,2A,6.1,94
-964,Thales Casa Grande,14,2A,1.0,95
-965,Caroline Montenegro,15,1A,7.7,89
-966,Asafe Pereira,16,2A,4.4,73
-967,Gustavo Sampaio,16,2A,7.0,52
-968,Otto Aragão,14,2B,2.4,97
-969,Alícia Ferreira,17,2A,9.7,100
-970,Joaquim Mendonça,17,1A,7.7,95
-971,Renan Sales,16,3B,3.2,53
-972,Cauê Novais,16,1B,5.9,66
-973,Isabella Fonseca,14,2A,1.3,76
-974,João Miguel da Mata,15,3B,8.1,80
-975,Stephany Dias,17,2B,7.6,75
-976,Dra. Caroline Nunes,16,3B,7.4,76
-977,Marcelo Nunes,14,3A,2.8,73
-978,Oliver Oliveira,16,2B,3.8,58
-979,Isaque Dias,16,2B,4.3,99
-980,Lucca Moura,14,3B,9.0,79
-981,Allana Nunes,15,3B,9.4,88
-982,Dante Rios,15,2A,8.6,50
-983,Rhavi da Cruz,17,3A,7.4,75
-984,Théo Araújo,14,2B,6.4,71
-985,Carolina Pimenta,17,3A,7.3,88
-986,Hadassa Farias,16,1B,0.5,63
-987,José Pedro Caldeira,16,1A,8.4,81
-988,Valentim Cardoso,17,1B,3.4,53
-989,Bella Cavalcanti,14,1A,1.6,58
-990,Manuela Abreu,17,2A,5.9,63
-991,Anna Liz Albuquerque,14,1B,2.9,73
-992,Ana Laura Ramos,14,2A,7.9,94
-993,Asafe Alves,16,1A,6.7,72
-994,Lavínia Novais,17,3A,3.7,66
-995,Ana Clara Silveira,16,3B,6.2,87
-996,Dr. Davi Miguel Moura,15,3B,8.1,58
-997,Rafael Campos,15,3A,4.4,86
-998,Lavínia Monteiro,14,3B,4.1,97
-999,Isabel Moraes,14,1A,0.4,81
+0,Dra. Hellena Silva,17,2B,9.0,73
+1,Sr. José Pedro Montenegro,15,1B,9.6,74
+2,Maysa Sá,16,1B,5.7,67
+3,Maria Isis Cardoso,17,1B,2.1,92
+4,Alice Albuquerque,17,3B,2.0,52
+5,Otto Lima,16,3B,0.2,58
+6,Vitor Lopes,14,1B,1.5,65
+7,Benjamin Cirino,15,2B,6.3,57
+8,Yan Pacheco,15,2B,3.9,100
+9,Ravi Lucca Freitas,14,2B,6.1,52
+10,Bárbara Freitas,16,3A,5.4,75
+11,Henry da Cunha,17,3A,4.7,83
+12,Gabrielly Lopes,14,3A,6.0,50
+13,Bento Siqueira,14,1B,0.7,78
+14,Danilo Silva,16,3B,4.3,65
+15,Benicio Rios,15,1B,9.9,94
+16,Sra. Zoe Nascimento,17,1A,3.3,67
+17,Luiza Gomes,16,1B,0.8,75
+18,Sra. Sophie Cirino,15,2B,0.7,73
+19,Maria Flor Vargas,17,1A,6.3,58
+20,Mariana Câmara,14,2B,6.9,77
+21,Ágatha Sampaio,17,1A,0.2,75
+22,Luiz Miguel da Conceição,15,2A,9.6,71
+23,Zoe Barbosa,15,3A,5.8,73
+24,Eduarda Sampaio,14,2B,2.6,67
+25,Henry Gabriel Guerra,14,2A,7.0,83
+26,Clarice Cirino,15,3A,3.7,55
+27,Maria Laura Barros,16,2A,2.6,91
+28,João Pedro Lima,15,1A,6.6,65
+29,Henry Moraes,15,3B,5.1,85
+30,Cecília Fogaça,17,2B,8.6,51
+31,Olívia Cirino,17,1A,4.0,70
+32,Igor Ferreira,16,3A,7.9,78
+33,Ana Laura Caldeira,17,3B,4.3,92
+34,Júlia Rodrigues,15,1A,0.4,69
+35,Lunna Nunes,15,2A,2.4,99
+36,Agatha Oliveira,15,3A,2.4,52
+37,Aylla Nogueira,15,3A,4.1,75
+38,Nina Barbosa,14,3B,5.6,88
+39,Benjamim Cavalcanti,16,2A,6.2,75
+40,Eloá Fogaça,16,3A,0.5,76
+41,Sra. Maria Isis Castro,15,1A,7.2,91
+42,Mateus Freitas,15,3A,0.7,89
+43,Dr. Luiz Fernando Rocha,16,2B,4.2,72
+44,Ana Sophia Cavalcante,14,1A,0.5,78
+45,Breno Câmara,15,2A,2.2,74
+46,Lorena Jesus,14,1A,7.4,64
+47,Miguel Cunha,14,1A,2.3,84
+48,Anna Liz Azevedo,16,2B,6.5,71
+49,Mirella da Paz,14,3B,6.4,95
+50,Ana Laura Barbosa,14,1A,5.4,81
+51,Dra. Jade Oliveira,14,3A,5.8,97
+52,João Pedro Aragão,14,1B,8.4,91
+53,Davi Lucas Silveira,16,2A,6.7,53
+54,Bianca da Paz,15,1A,7.8,88
+55,Eduardo Guerra,14,2A,9.7,52
+56,Oliver Martins,16,2A,5.7,50
+57,Olivia Almeida,16,2A,4.0,52
+58,Beatriz Teixeira,14,1B,6.5,58
+59,Brayan Fonseca,15,2A,2.2,90
+60,Camila Camargo,15,1B,1.6,50
+61,Ana Vitória Pacheco,17,2B,0.4,72
+62,Bruna da Costa,15,3B,8.0,84
+63,Mariane Vasconcelos,16,3A,5.9,60
+64,Carolina da Costa,17,1B,2.4,93
+65,Alana Correia,16,3A,3.3,76
+66,Miguel Guerra,14,3A,4.6,70
+67,Thomas Caldeira,17,1A,2.0,69
+68,Vitor Pimenta,17,2A,0.1,55
+69,Caroline Nunes,17,2A,5.9,78
+70,Rodrigo Gonçalves,15,1B,6.0,88
+71,Maysa da Cunha,14,1A,5.0,81
+72,Eloah Montenegro,16,3B,3.2,80
+73,Lara Silva,17,3B,1.0,61
+74,Ester Duarte,14,2A,7.3,99
+75,Lucca Campos,15,1B,3.0,89
+76,Dom Caldeira,14,3A,4.2,78
+77,Ryan Porto,17,2B,4.1,53
+78,Luan da Mata,14,3B,4.5,56
+79,Dra. Maria Fernanda Costela,15,1B,6.6,88
+80,Sr. Luiz Gustavo Alves,16,2B,2.9,61
+81,Gustavo Henrique Sales,16,2B,6.5,56
+82,Sofia Alves,17,1B,5.9,79
+83,Ana Liz Lima,15,3A,2.5,79
+84,Srta. Emilly Casa Grande,15,2B,0.5,98
+85,Luiz Henrique Cavalcanti,15,2B,3.4,92
+86,Ian Azevedo,16,2B,2.6,79
+87,Valentim Vieira,14,3B,2.8,53
+88,Nicole Rios,17,1B,2.2,73
+89,Caleb Costela,16,2A,3.3,95
+90,Dra. Sofia das Neves,17,2A,7.1,63
+91,Sophia Aparecida,17,3B,4.1,50
+92,Levi Oliveira,17,1A,0.7,50
+93,Brenda Andrade,14,1A,0.6,57
+94,Cecilia da Rosa,17,3B,0.6,75
+95,Aylla Azevedo,17,3A,9.0,91
+96,Ana Vitória Pimenta,14,3B,4.6,62
+97,Alexia Alves,17,1A,7.9,78
+98,Cecília Correia,15,3A,0.5,69
+99,Isaque Costa,15,1A,7.2,88
+100,Ana Casa Grande,14,1A,0.5,81
+101,Thales Silveira,14,3B,7.8,74
+102,Sr. Thales Silva,16,1A,3.2,79
+103,Luiz Fernando Brito,15,2B,6.0,89
+104,Renan Camargo,14,3B,7.0,89
+105,Sra. Maysa Silva,16,1B,2.1,70
+106,Vitória Pires,17,3A,6.0,67
+107,Maria Clara Cassiano,16,2B,2.1,89
+108,Thiago Camargo,15,3A,8.0,61
+109,Nicolas Martins,14,1A,5.7,94
+110,Laís Gomes,15,1A,3.2,89
+111,Isabelly Jesus,14,3A,8.2,55
+112,Larissa da Conceição,17,1B,3.3,67
+113,João Felipe Aparecida,16,2A,6.6,66
+114,Eduarda Araújo,15,1B,2.2,71
+115,Clarice Câmara,16,2A,1.2,77
+116,Bianca Nogueira,17,1B,6.9,65
+117,Caroline Moreira,17,3B,2.1,91
+118,Dr. Cauã Sampaio,14,1B,0.0,60
+119,Benicio Jesus,15,1A,4.3,97
+120,Ana Clara Oliveira,14,2A,8.4,62
+121,Kaique da Cruz,15,3A,7.6,84
+122,Dra. Ana Vitória Pires,14,1A,0.2,83
+123,Sr. Asafe Montenegro,15,1A,3.2,100
+124,Davi Miguel Rezende,17,2B,6.3,71
+125,Diego Pastor,17,3B,6.1,51
+126,Yago Moraes,14,1A,5.2,68
+127,Isabel Moreira,17,3A,0.5,53
+128,Ana Cecília Freitas,15,2B,4.9,75
+129,Renan Nogueira,17,2A,3.2,65
+130,Dr. Benjamin Viana,15,3B,7.8,52
+131,Miguel Brito,16,2B,2.7,98
+132,Dr. Kaique Ramos,14,2B,7.3,67
+133,Fernando Cassiano,15,1A,8.9,68
+134,Hadassa Novaes,14,1A,1.3,89
+135,Isadora Carvalho,15,3B,2.0,86
+136,Ana Luiza Sá,17,3A,0.1,60
+137,Alexia Macedo,14,3A,7.9,66
+138,Lucca da Paz,17,3A,5.8,60
+139,Srta. Clarice Rocha,16,2B,3.5,86
+140,Yasmin Silva,16,3B,4.6,57
+141,Maria Eduarda Macedo,17,1B,2.9,54
+142,Isabela Oliveira,16,2B,7.2,56
+143,Maria Flor Marques,14,3A,1.6,60
+144,Sara Pimenta,17,1B,9.3,50
+145,Brenda Pimenta,14,2A,4.9,83
+146,Emanuella Brito,17,3B,1.9,57
+147,Enzo Melo,15,3B,2.5,95
+148,Sra. Lara Sales,15,3B,4.3,92
+149,Ana Vitória Martins,17,1B,2.7,87
+150,Raquel Lopes,14,1A,4.6,59
+151,Arthur Barros,14,2B,2.8,100
+152,Maria Helena Aparecida,15,1A,8.2,95
+153,Letícia da Rocha,15,3A,1.8,60
+154,Dra. Cecília Monteiro,14,2B,6.5,93
+155,Luara das Neves,14,2B,0.7,67
+156,Bruno Rezende,14,1A,6.1,82
+157,Emanuelly Vieira,15,3A,7.6,96
+158,Ravi Câmara,14,3A,1.0,87
+159,Elisa das Neves,17,1A,5.9,53
+160,Alana Martins,16,2A,2.7,97
+161,Eduarda Fonseca,16,2A,6.2,86
+162,Maria Luísa Viana,17,1A,0.2,70
+163,Matteo da Costa,16,3B,3.6,68
+164,Gabriel Siqueira,15,1A,3.4,78
+165,Sra. Esther Andrade,15,2B,8.0,57
+166,Dra. Ana Vitória Pastor,16,1A,8.1,50
+167,Sra. Valentina Brito,16,2B,7.7,50
+168,Caio Gonçalves,14,2A,1.8,94
+169,José Pedro Pimenta,16,2B,2.9,67
+170,Danilo Albuquerque,14,1A,0.8,86
+171,Mariana Castro,16,2A,6.0,67
+172,Guilherme Camargo,17,2A,9.9,88
+173,Leonardo Leão,16,3B,1.9,94
+174,Sophia Cavalcanti,14,2A,10.0,61
+175,Ana Clara da Cunha,15,3A,5.6,94
+176,Bárbara da Cruz,17,1B,0.2,75
+177,Anthony Gabriel Andrade,14,2A,5.5,58
+178,João Miguel Freitas,15,3B,2.2,70
+179,Ryan Marques,17,3A,0.5,58
+180,Diego Costa,17,2B,9.4,66
+181,Francisco Silveira,15,1A,8.2,58
+182,Vitor Silva,17,1A,2.3,77
+183,Luiz Otávio Santos,14,3B,8.3,66
+184,Dr. Thomas Caldeira,15,2A,7.8,80
+185,Rafael Guerra,17,2B,4.7,89
+186,André da Paz,14,2B,1.7,62
+187,Leandro Souza,17,2A,0.5,88
+188,Beatriz Alves,15,2A,6.5,54
+189,Juan Aparecida,15,3A,6.6,53
+190,Henry Gabriel Fernandes,15,3A,0.5,61
+191,Lavínia Sampaio,14,2A,1.9,53
+192,Vitor Andrade,16,3B,6.8,80
+193,Ester Rios,17,2B,1.1,92
+194,Paulo Novaes,17,2B,2.8,50
+195,Letícia das Neves,16,2A,2.1,72
+196,Dr. Enzo Gabriel Viana,14,1B,2.0,60
+197,Sarah Alves,16,3A,5.6,50
+198,Luiz Henrique Lopes,17,1B,2.5,89
+199,Sra. Bruna da Mota,17,1A,4.8,82
+200,Benicio Duarte,15,1A,3.1,81
+201,Esther Machado,16,2B,9.7,72
+202,Mateus Borges,16,1A,9.9,51
+203,Ágatha Aparecida,16,2A,9.0,74
+204,Maria Isis Novais,17,2A,6.6,66
+205,Bella Novaes,16,2A,0.3,65
+206,Lara Castro,15,1B,2.1,90
+207,Benjamim Cunha,14,3B,4.6,93
+208,Júlia Rezende,16,3B,9.6,56
+209,Benicio Cirino,17,2B,5.5,84
+210,Júlia Garcia,15,2B,6.4,65
+211,João Felipe Cirino,15,1A,6.5,81
+212,Isabel Monteiro,16,1B,7.8,65
+213,Pietra da Paz,16,1B,8.3,91
+214,Eduardo da Mota,16,1B,3.6,53
+215,Pedro Miguel Nunes,14,1B,5.9,55
+216,Augusto da Costa,17,1B,0.9,51
+217,Eduardo Barros,17,3B,1.2,75
+218,Melina Aragão,16,1B,9.7,75
+219,Dr. Enrico Melo,17,2A,6.1,87
+220,Dr. Bento Costa,17,2A,6.8,55
+221,Nina da Paz,16,2B,8.2,58
+222,Luiz Felipe Melo,14,2A,5.9,86
+223,Caleb Castro,14,3A,7.6,69
+224,Stella Jesus,14,3B,4.3,95
+225,Julia Lopes,14,1B,8.5,53
+226,Ana Vitória Pereira,15,1B,8.9,92
+227,Aylla Aparecida,16,3A,1.6,96
+228,Dr. Bento das Neves,15,3A,9.6,94
+229,Luna Guerra,16,1A,2.5,57
+230,Lucas Fernandes,14,1A,6.2,63
+231,Luísa Marques,17,3A,1.2,100
+232,Beatriz Pastor,16,3B,7.3,75
+233,Sra. Cecilia Rios,17,2A,4.0,85
+234,Matheus Farias,15,1A,1.5,82
+235,Ravi Lucca Lopes,15,3A,6.7,92
+236,Sr. Rafael da Cruz,17,2A,7.4,91
+237,Caio Marques,14,3A,1.2,77
+238,Elisa Lima,15,1A,3.7,94
+239,Breno Albuquerque,16,2B,1.7,63
+240,Luiz Fernando Fogaça,17,3A,6.0,73
+241,Breno da Mota,17,3B,4.3,59
+242,Letícia Moraes,17,1B,5.8,96
+243,Liam Sales,16,2A,0.2,71
+244,Renan Pacheco,17,1A,0.3,87
+245,Alana Fonseca,17,3A,1.7,97
+246,Bella Guerra,15,2A,0.7,98
+247,Sophia Cavalcanti,17,1A,1.1,90
+248,Helena Vasconcelos,16,1A,0.7,71
+249,Maria Júlia Costa,14,3A,3.4,94
+250,Alexia Cirino,14,2A,9.7,94
+251,Arthur Miguel Garcia,17,3B,7.3,84
+252,Pedro Barbosa,17,1B,0.7,62
+253,Melina Oliveira,14,3B,8.7,89
+254,Rael Azevedo,15,1B,2.0,70
+255,Maria Flor Cassiano,14,3A,5.3,62
+256,Vicente Ramos,15,3A,9.0,70
+257,Ana Cecília Garcia,16,2B,1.7,77
+258,Maria Helena Barros,15,2B,0.8,77
+259,João Gabriel Oliveira,17,2B,9.9,52
+260,João Nogueira,16,1A,5.4,57
+261,Yasmin Camargo,16,2A,4.3,67
+262,Alexia Pastor,16,1A,2.6,59
+263,Sra. Olivia Campos,16,2B,0.3,54
+264,Maria Vitória Sales,16,3B,1.0,75
+265,Alícia Monteiro,17,1A,0.1,68
+266,João Gabriel Guerra,16,1B,0.3,90
+267,Helena Borges,16,3B,2.4,56
+268,Sr. Guilherme das Neves,15,3B,2.7,92
+269,Yuri Novais,14,3A,3.4,58
+270,Joaquim Lopes,16,3B,3.5,95
+271,Luara Caldeira,14,3B,4.4,79
+272,Melina Silveira,15,2B,0.8,62
+273,Dra. Maria Novais,17,3B,5.9,100
+274,José Miguel da Costa,14,2B,5.3,83
+275,Sr. Davi Azevedo,14,3B,7.0,73
+276,Noah Porto,17,2A,1.2,88
+277,Sra. Sara da Mata,16,2A,4.8,62
+278,Carlos Eduardo Pinto,16,3A,1.3,61
+279,Liz Machado,17,3B,9.3,61
+280,Camila Albuquerque,16,3B,4.3,66
+281,Lívia Andrade,16,3B,2.4,71
+282,Juan da Paz,17,1B,0.2,92
+283,Ana da Cunha,17,2B,0.1,73
+284,Srta. Alana Duarte,15,2A,7.2,73
+285,Bella Carvalho,14,2B,3.7,70
+286,Asafe Teixeira,17,3A,4.4,87
+287,Liz Andrade,15,3B,3.2,68
+288,Luiz Otávio Cassiano,17,2B,5.2,80
+289,Ísis Machado,15,2A,3.5,51
+290,Levi Pastor,14,1B,6.3,94
+291,Murilo Lima,15,1B,6.5,59
+292,Paulo Ferreira,16,2A,2.6,82
+293,Ana Vitória Cassiano,15,2A,8.2,100
+294,João Vitor Cassiano,17,3A,8.2,94
+295,Dr. Gustavo Lopes,17,2A,7.0,57
+296,Sophia Alves,14,3A,1.2,87
+297,Dra. Ana Luiza Brito,15,2A,8.2,76
+298,João Miguel Moraes,14,3A,4.4,65
+299,Liz Campos,15,1A,2.5,74
+300,Arthur Miguel Lopes,17,1B,2.9,83
+301,Kaique Mendes,14,1B,4.3,54
+302,Srta. Carolina Rodrigues,14,3A,9.3,54
+303,Maria Helena Mendes,17,2B,0.7,77
+304,Marcos Vinicius Martins,16,3B,4.4,63
+305,Maria Cecília Campos,16,1A,0.4,88
+306,Agatha Macedo,14,3B,7.2,51
+307,Antônio Ribeiro,16,3A,5.7,66
+308,Caroline da Costa,14,1B,9.1,56
+309,Catarina Cardoso,16,2A,2.3,87
+310,Esther Garcia,17,1B,8.1,55
+311,Theodoro da Mata,17,1B,6.3,100
+312,Maria Vitória Aparecida,17,1B,2.1,56
+313,Davi Lucas Montenegro,16,1A,0.2,65
+314,Davi Lucas Almeida,15,2A,4.6,76
+315,Sra. Maria Liz Lima,14,3B,8.8,83
+316,Davi Lucas da Mota,16,1A,6.6,67
+317,Noah Melo,16,2A,6.6,69
+318,Dr. Thiago da Luz,17,2B,5.9,56
+319,Clarice Cavalcanti,14,3A,1.0,58
+320,Theodoro Araújo,16,3B,3.2,91
+321,Arthur da Conceição,15,3B,0.1,56
+322,José da Conceição,15,3A,6.9,55
+323,Ana Liz Vargas,16,1B,3.0,78
+324,Ana Vitória Castro,17,2B,9.2,73
+325,Davi Miguel Siqueira,16,3B,6.8,96
+326,Sra. Maria Alice Caldeira,17,3A,1.9,74
+327,Paulo Teixeira,14,2A,4.8,67
+328,Srta. Hellena Sampaio,17,2B,3.6,89
+329,Valentim Camargo,17,3A,5.5,72
+330,Maysa Oliveira,15,1A,3.8,73
+331,Agatha Silva,15,2B,1.2,68
+332,Gustavo Henrique Albuquerque,16,1A,5.7,70
+333,Davi Lucas Cunha,16,3A,5.6,96
+334,Ravi Sousa,15,2B,2.0,50
+335,Anthony Gabriel Barbosa,16,3B,2.0,100
+336,Helena Correia,17,3A,7.9,95
+337,Maria Alice Cassiano,14,2A,9.3,67
+338,Kamilly Aparecida,15,2B,4.4,53
+339,Mariana Castro,16,3A,1.3,66
+340,Maria Alice Jesus,17,3B,7.0,54
+341,Yuri Machado,17,2B,7.8,67
+342,Arthur Miguel Sá,16,2A,2.9,64
+343,Arthur Gabriel da Luz,14,1B,3.5,63
+344,Liam Ramos,14,3A,6.3,83
+345,Ana Lívia Nunes,17,2A,2.6,88
+346,Bernardo Machado,15,3A,7.1,71
+347,Dr. Danilo Silva,14,1B,7.0,72
+348,Pietra Mendonça,17,1A,7.9,61
+349,Thales Lopes,16,2A,2.1,63
+350,Rafaela Cardoso,16,3A,3.1,67
+351,Isabel Cavalcanti,16,3A,3.3,81
+352,Luiz Felipe Ribeiro,17,3B,8.7,61
+353,Dr. Erick Jesus,17,2A,4.0,85
+354,Eloá Carvalho,14,1B,9.4,67
+355,Maysa da Paz,14,1A,3.5,51
+356,Alexandre Viana,17,1B,4.9,64
+357,Antônio Abreu,15,3A,0.6,51
+358,Daniela Camargo,16,1A,5.2,57
+359,Yasmin Gomes,14,1B,4.0,65
+360,Gabriela Moraes,17,1B,6.3,90
+361,Lara Nogueira,15,1A,6.2,77
+362,Gabrielly Alves,14,1B,2.0,67
+363,João Felipe Cirino,17,2A,3.0,88
+364,Marina Garcia,16,1B,9.1,74
+365,Maitê Aragão,15,1A,6.1,62
+366,Valentim Sousa,14,3B,8.2,67
+367,João Vitor Campos,17,3A,8.9,76
+368,Vitória Siqueira,17,3A,7.9,99
+369,Alexia Câmara,15,3B,0.7,93
+370,Melina Melo,15,1A,6.4,83
+371,Melissa Fogaça,16,3A,1.2,53
+372,Dr. Léo Nunes,15,3A,1.3,93
+373,Bárbara Sousa,17,2A,8.8,81
+374,Sr. Marcos Vinicius Gonçalves,16,1A,9.1,97
+375,Maria Helena Viana,14,1B,3.5,66
+376,Maria Helena Barros,17,2A,3.6,65
+377,Sr. Caleb Oliveira,14,1A,9.7,84
+378,Pedro Miguel da Paz,17,1B,8.4,99
+379,Sr. Davi Fernandes,14,2A,4.7,51
+380,Beatriz Fonseca,17,3A,2.3,55
+381,João Gabriel Monteiro,14,2A,9.8,88
+382,Henrique Pacheco,17,3A,5.7,72
+383,Sra. Kamilly da Luz,14,3A,2.9,96
+384,Maya Azevedo,15,3B,9.4,57
+385,Benjamin Rodrigues,15,2B,9.5,60
+386,Sofia da Rocha,16,1B,2.2,87
+387,Samuel Mendonça,17,1A,8.2,59
+388,Marina Cunha,16,1B,0.9,100
+389,Ana Carolina Novais,15,3A,0.9,75
+390,Aurora Jesus,16,1A,7.4,80
+391,Dra. Cecilia Fonseca,17,2A,1.1,79
+392,Davi Miguel Camargo,15,1B,1.7,90
+393,Rhavi Vasconcelos,14,2B,0.3,55
+394,Alexia Gomes,14,1B,5.7,94
+395,Beatriz da Cruz,15,3B,4.9,76
+396,Olivia Castro,17,3A,5.9,70
+397,Arthur Gabriel Andrade,15,3B,2.1,79
+398,João Vitor Monteiro,15,2B,4.0,54
+399,Sra. Julia Fonseca,14,1B,7.2,87
+400,Diego da Cruz,16,2A,5.8,89
+401,Srta. Olivia Pinto,16,2A,3.0,100
+402,Ana Clara Pastor,17,1B,9.7,97
+403,Anthony Gabriel Alves,16,3B,6.2,51
+404,Rafael Caldeira,14,2A,6.8,89
+405,Maria Cecília Caldeira,16,3A,1.6,62
+406,Sra. Eduarda Aparecida,14,1B,8.7,61
+407,Marina Lima,16,2B,5.1,75
+408,Theo da Rosa,16,1A,9.2,100
+409,Antonella Pacheco,16,3B,4.3,52
+410,Igor Lima,17,1A,8.6,85
+411,Alexia Cassiano,16,3B,7.3,74
+412,Dra. Maria Luiza Oliveira,14,2B,9.9,85
+413,Dra. Kamilly Araújo,17,3B,1.2,72
+414,Eduarda Martins,15,3A,2.0,75
+415,Carolina Ferreira,17,1B,2.8,67
+416,Ana Cunha,14,3B,8.1,87
+417,Lorenzo Martins,14,2B,1.6,84
+418,Luiza Silveira,14,1A,8.6,63
+419,Dr. Matteo Vargas,15,1B,4.1,61
+420,Noah da Cunha,15,2A,0.6,73
+421,Matheus Brito,15,3B,0.4,75
+422,Hellena Barros,14,2A,3.5,52
+423,Isabel Aragão,14,3B,2.3,51
+424,Ana Lívia Novaes,14,2A,0.4,65
+425,Pedro Henrique Leão,14,2B,8.2,65
+426,Dra. Maria Vitória Pires,16,3A,5.1,74
+427,Isabel Guerra,16,2B,3.6,67
+428,Oliver Leão,14,3A,3.7,84
+429,Júlia Cirino,14,1B,3.3,85
+430,Dr. Theodoro Nascimento,16,3A,3.5,54
+431,Thales da Rocha,15,1A,7.1,98
+432,Elisa Rocha,17,3B,4.3,53
+433,Caleb Freitas,15,1A,6.8,67
+434,Fernando Novais,16,2A,0.3,97
+435,Gabrielly Brito,14,1A,8.5,66
+436,Dra. Clarice Viana,16,1A,0.4,81
+437,Mariana Borges,16,1A,8.7,78
+438,Raquel Lima,16,2B,4.9,70
+439,Luana da Cruz,17,2A,3.9,61
+440,Julia Moreira,14,2A,3.1,58
+441,Ana Luiza Jesus,15,2A,0.1,50
+442,Rodrigo Camargo,15,3A,6.6,79
+443,Calebe Vieira,14,1A,4.2,57
+444,Melina Novais,16,3A,5.9,92
+445,Dr. Emanuel Leão,14,3A,9.5,61
+446,Sr. Kaique Teixeira,17,2A,3.4,97
+447,Bruno Marques,16,2A,1.6,61
+448,Maria Clara Brito,16,1B,8.9,85
+449,Enzo Gabriel Araújo,15,3A,9.9,72
+450,Elisa Fonseca,17,3A,9.3,62
+451,Daniela Castro,15,2A,2.1,95
+452,Milena Sales,17,1B,8.2,90
+453,Yan Jesus,15,3A,0.9,94
+454,Rhavi Aragão,14,1B,6.2,72
+455,Dante das Neves,16,2B,4.6,72
+456,Kevin da Cunha,15,3A,5.6,90
+457,Srta. Mariah Almeida,16,3B,1.2,53
+458,Dra. Ísis das Neves,15,3B,1.3,67
+459,Danilo Peixoto,15,3B,0.4,59
+460,Srta. Isabella Albuquerque,17,2A,5.6,71
+461,Isis Guerra,14,2A,7.8,55
+462,Maria Cecília Freitas,15,1A,9.1,56
+463,Emanuel Gonçalves,16,1A,6.3,85
+464,Sara Freitas,17,3B,0.3,76
+465,Gabrielly da Cunha,16,1A,7.8,61
+466,Helena Rodrigues,15,1B,2.3,53
+467,Rodrigo Lopes,15,2B,6.0,77
+468,Sofia Ribeiro,14,3A,5.5,100
+469,Srta. Isabela Monteiro,15,1B,3.8,81
+470,Dr. Augusto Mendonça,14,3A,4.7,96
+471,João Vitor Leão,15,3B,2.8,99
+472,Luiz Fernando Dias,15,2A,2.2,81
+473,Bruno Sales,16,2B,3.5,61
+474,Stephany Sampaio,16,1A,8.7,82
+475,Lorenzo Jesus,16,3B,1.8,100
+476,Kamilly Albuquerque,14,3B,3.7,69
+477,Maria Sophia Barros,14,3A,3.5,73
+478,Sra. Maria Sophia Aragão,15,2A,4.0,92
+479,Raul Borges,14,3A,8.7,53
+480,José Pedro Viana,14,2B,8.0,99
+481,Apollo Lima,14,2A,0.4,85
+482,Julia Cavalcante,14,2A,4.4,87
+483,Heloísa Novaes,14,3A,9.0,100
+484,Benicio da Rocha,17,3A,0.1,55
+485,Marina Melo,16,1B,6.2,75
+486,Sabrina Silveira,15,2B,4.2,77
+487,Juliana Costela,14,2A,9.2,63
+488,Paulo Nascimento,16,3A,2.9,85
+489,Mirella Rocha,14,3A,3.2,73
+490,João Guilherme Fogaça,15,3B,7.6,62
+491,João Guilherme da Cunha,16,1B,5.8,61
+492,Dra. Fernanda da Mota,15,3B,1.3,67
+493,Renan Guerra,16,1B,0.5,67
+494,Jade Fernandes,17,3A,4.8,97
+495,Ayla Rodrigues,17,3B,3.3,85
+496,Emanuella Pires,15,3B,2.5,60
+497,Ana Júlia Novaes,17,1B,4.7,52
+498,Ana Júlia Cunha,15,2B,6.1,91
+499,Samuel da Mata,17,2A,3.4,71
+500,Sra. Letícia Moraes,15,1B,8.4,78
+501,Calebe Costela,16,1B,7.7,62
+502,Clarice Rodrigues,17,3B,7.8,51
+503,Heloisa Sousa,17,2B,0.1,98
+504,Sophia Moraes,15,2A,8.4,66
+505,Antonella Brito,14,3B,7.2,56
+506,Noah Pacheco,16,1A,2.1,53
+507,Srta. Catarina Brito,16,3A,7.2,81
+508,Joana Cardoso,16,2A,4.7,78
+509,Lucas Vieira,15,2B,2.8,57
+510,Liam Sales,14,1B,9.6,82
+511,João Felipe Sampaio,17,1B,5.5,86
+512,Isis das Neves,14,2A,9.1,73
+513,Vitor Gabriel Pimenta,17,3A,2.5,100
+514,Sr. Luiz Miguel da Mota,14,1B,1.8,94
+515,José Pedro Melo,14,1A,3.5,60
+516,Elisa Novaes,15,1B,4.8,89
+517,Srta. Pietra Vargas,15,1B,0.6,56
+518,Sr. Brayan Gonçalves,16,3A,4.9,72
+519,Ana Júlia Rios,17,2A,1.5,63
+520,Dr. Davi Lucas Costa,14,1A,0.5,87
+521,Milena Mendonça,14,2B,9.2,73
+522,Pedro Miguel Farias,16,1A,5.0,66
+523,Paulo Cassiano,15,3A,8.7,72
+524,Mathias Martins,17,3A,5.3,60
+525,Luan Ribeiro,17,3A,1.8,75
+526,Vinicius Sampaio,16,1B,8.4,66
+527,Otto Jesus,15,1B,2.7,88
+528,Dom Peixoto,14,1A,2.5,58
+529,Melissa Dias,15,3B,3.5,72
+530,Dr. Guilherme da Cruz,15,2B,3.7,60
+531,Noah Leão,17,1B,7.2,72
+532,Mariah Camargo,15,3B,0.1,86
+533,Vitória Lima,16,2A,1.8,50
+534,Vinicius Costela,16,1B,8.9,76
+535,Sr. Ravi Lucca Leão,14,3A,0.9,50
+536,Davi Luiz Vieira,15,3B,5.2,89
+537,Dr. Paulo Cassiano,17,2B,1.7,80
+538,Antony Monteiro,15,3B,6.0,58
+539,Allana Marques,16,2B,1.8,74
+540,José Miguel Vargas,14,3A,3.9,91
+541,Sophia Porto,17,2B,5.6,84
+542,Vitor da Cunha,16,1A,6.9,91
+543,Daniel Barbosa,17,3A,4.8,67
+544,Enrico Casa Grande,17,2A,9.0,77
+545,Srta. Yasmin Lima,17,1B,6.1,70
+546,João Miguel Almeida,14,1A,3.9,94
+547,Hadassa Novais,16,3B,0.9,92
+548,Felipe da Mota,15,1B,0.5,88
+549,Vitor Siqueira,17,2B,3.3,81
+550,Bianca Silva,17,1A,2.3,84
+551,Enzo Gabriel da Cruz,14,2B,9.1,100
+552,Benicio Cassiano,14,3B,2.6,67
+553,Ana Julia Almeida,16,1A,5.8,71
+554,Melina Porto,15,1B,3.2,77
+555,Yasmin da Conceição,14,3A,8.0,91
+556,Sr. Thales da Mota,17,2A,7.3,98
+557,Luísa Freitas,17,2B,7.9,99
+558,Mariana Lopes,14,3B,0.9,86
+559,Sra. Milena Moreira,17,2A,0.5,92
+560,Ana Cecília Marques,17,2B,3.7,89
+561,Sra. Heloísa Gonçalves,14,2B,2.2,80
+562,Sofia Freitas,16,3A,4.8,55
+563,Dra. Lavínia Freitas,15,2B,0.1,56
+564,Sr. Kaique Barbosa,14,3B,9.0,58
+565,Luiz Gustavo Sampaio,14,3B,1.7,92
+566,Vitória Dias,14,3B,3.5,70
+567,Paulo Campos,15,3A,1.8,59
+568,Dr. Davi Miguel Montenegro,14,2A,5.0,98
+569,Ana Júlia Nascimento,16,2A,7.5,73
+570,Sr. Ryan Siqueira,16,2B,4.5,61
+571,Lívia Santos,16,2A,0.4,67
+572,Ayla Fogaça,15,3B,8.3,85
+573,Oliver Aragão,14,3A,5.9,50
+574,Dr. Davi Miguel Montenegro,14,3B,9.3,74
+575,Dr. Anthony Gabriel Oliveira,16,3A,5.5,79
+576,Dr. Josué Martins,14,3A,3.9,94
+577,Gael Henrique Mendes,17,1B,0.7,51
+578,Ana Correia,17,3B,4.9,60
+579,Liam Araújo,16,2B,8.4,59
+580,Dr. Thiago Barros,16,1A,0.5,68
+581,Sofia Fogaça,14,3B,0.0,81
+582,Benjamin Rios,17,2B,1.1,73
+583,Lucas Gabriel Freitas,17,3B,5.8,78
+584,Nicolas Souza,14,1A,0.8,82
+585,Sr. Arthur Gabriel Pacheco,14,2B,3.8,54
+586,Matteo Macedo,16,2B,9.5,81
+587,Rael Gonçalves,16,1B,3.5,61
+588,Maya Fonseca,17,2B,4.5,63
+589,Sr. José Pedro Fogaça,17,3B,1.9,95
+590,Ágatha Aparecida,16,3B,0.6,67
+591,Dr. Marcelo Cavalcanti,15,2A,6.6,66
+592,Olívia Farias,14,2A,9.5,52
+593,João Gabriel Fogaça,17,3B,6.2,80
+594,Eduardo Ribeiro,14,3A,9.8,52
+595,Emanuel Siqueira,17,1A,3.2,81
+596,Srta. Maria Luiza Lopes,16,1A,5.5,95
+597,Leandro Martins,16,2A,0.3,91
+598,Anna Liz Viana,16,1A,0.8,90
+599,Sophia Duarte,17,2B,2.5,60
+600,Sophia Macedo,16,3A,3.8,86
+601,Henry Pires,16,3B,4.0,76
+602,Ana Liz Cardoso,17,3A,5.0,98
+603,Theodoro Machado,17,1A,0.4,66
+604,Luiz Miguel Silveira,17,1B,9.0,80
+605,Marcos Vinicius Gonçalves,17,3B,0.9,64
+606,Giovanna Costa,16,2A,2.4,73
+607,Nicolas Borges,14,1B,1.4,80
+608,Benjamin Ramos,14,3B,8.7,56
+609,Luiz Fernando Monteiro,14,3A,0.1,66
+610,Luara da Luz,14,3A,8.6,51
+611,Alícia Caldeira,15,2B,4.0,96
+612,Eloah Ribeiro,14,1A,6.5,84
+613,José Pedro Pinto,14,3A,4.8,60
+614,Antonella Cavalcante,15,2B,1.2,65
+615,Gustavo Henrique Cassiano,14,3A,1.9,56
+616,Marcos Vinicius da Conceição,14,2B,5.2,91
+617,Dr. Otávio Macedo,14,3B,5.2,52
+618,Henrique da Conceição,14,2A,6.5,86
+619,Lucas Gabriel Pereira,15,1A,5.7,76
+620,Dr. Apollo Marques,15,3A,8.1,56
+621,Raquel Andrade,15,1B,9.8,77
+622,Dra. Maria Moura,15,3A,7.2,94
+623,Sabrina Moreira,15,1B,0.7,50
+624,Srta. Ana Carolina Ribeiro,17,2A,4.6,69
+625,Maria Liz Nogueira,17,1A,6.8,68
+626,Maria Luísa da Mota,15,1B,1.3,97
+627,Dra. Ana Vitória Pereira,15,3A,6.7,81
+628,Luiz Miguel Rezende,15,2A,0.7,78
+629,Jade Pastor,17,2A,6.6,53
+630,Emanuel Aragão,15,2B,3.9,97
+631,Rhavi Oliveira,14,3A,4.0,63
+632,Pietro Cavalcante,16,3A,2.3,78
+633,João Miguel da Luz,17,3B,9.8,81
+634,Juan Viana,17,3B,9.5,76
+635,Arthur Cassiano,17,3A,4.7,95
+636,Helena Câmara,14,1A,9.0,62
+637,Theo Rios,17,2B,7.8,69
+638,Srta. Maria Alves,17,1A,1.5,75
+639,Sra. Sarah Pereira,15,3A,3.5,54
+640,Maria Clara Lima,16,3A,0.4,81
+641,Olívia da Costa,15,3B,4.5,56
+642,Lorenzo Santos,15,3B,2.1,59
+643,Calebe Viana,14,1A,3.1,94
+644,João Nunes,16,2A,5.9,77
+645,Raquel Campos,14,1A,7.4,85
+646,Heloisa Fonseca,14,2A,5.2,67
+647,Davi Cunha,16,1B,0.4,87
+648,Hellena Macedo,15,1B,0.5,96
+649,João Gabriel da Rocha,15,1B,3.8,100
+650,Maria Helena Rodrigues,17,1B,9.7,51
+651,Asafe Pastor,17,1B,4.5,84
+652,Luana Cardoso,17,1A,8.7,76
+653,Sophie Sousa,16,3B,4.3,83
+654,João Lucas Gomes,15,3B,0.2,53
+655,Benjamin Almeida,14,3A,3.3,74
+656,Aurora Cardoso,17,1B,1.2,96
+657,Aylla Cardoso,15,3B,0.3,86
+658,Mariah da Luz,15,1A,5.5,83
+659,Vitor Gabriel Duarte,15,3B,0.3,78
+660,Otto Porto,16,3A,10.0,51
+661,Danilo Almeida,15,2A,8.0,87
+662,Srta. Fernanda Marques,16,1A,6.4,62
+663,Arthur Miguel Aragão,15,3A,4.5,81
+664,Guilherme da Mota,14,1A,6.1,95
+665,Sr. Joaquim Pacheco,16,3B,6.2,55
+666,Srta. Maria Eduarda Novais,14,2A,4.8,75
+667,Noah Nascimento,14,3A,9.5,79
+668,Carlos Eduardo Sampaio,16,2A,9.2,80
+669,José Pedro Viana,15,2B,8.3,96
+670,Zoe Andrade,16,2B,6.4,84
+671,Julia Monteiro,14,1B,1.6,71
+672,Sra. Letícia Santos,16,2B,9.7,94
+673,Ana Carolina Ribeiro,14,1A,9.6,53
+674,Caroline Carvalho,16,1B,6.6,82
+675,Maysa Vargas,14,3B,5.4,98
+676,Rebeca da Rocha,17,2A,6.1,79
+677,Ana Clara da Conceição,17,2A,2.3,63
+678,Thiago da Mata,14,1B,3.4,67
+679,Ravi Lucca Lima,15,2A,0.6,74
+680,Srta. Agatha da Mota,16,1B,4.8,70
+681,Anthony Gabriel Caldeira,14,2B,5.2,79
+682,Gustavo Henrique Porto,16,1A,7.1,94
+683,Luiz Gustavo Pimenta,15,2B,9.8,55
+684,Henry Gabriel Farias,15,1B,7.2,90
+685,Maya Câmara,14,3A,8.7,74
+686,Luna Câmara,14,3A,8.5,72
+687,Letícia Castro,14,2A,9.0,78
+688,Maria Julia Martins,16,3B,0.5,66
+689,Heitor Castro,15,1A,9.3,86
+690,Davi Lucas Albuquerque,15,3A,4.4,95
+691,Helena Correia,14,2B,9.7,88
+692,Otto Martins,16,3A,8.2,84
+693,Maria Vitória Oliveira,14,1B,5.7,66
+694,Dra. Amanda Correia,15,2A,1.9,67
+695,Valentim Pimenta,17,3A,0.5,77
+696,João Miguel da Cruz,14,1A,1.1,72
+697,Stella Garcia,16,3B,0.5,94
+698,Sra. Nina Caldeira,14,3A,9.3,58
+699,Helena Sampaio,15,2A,1.5,50
+700,Yan Brito,14,3A,5.5,85
+701,Dr. Cauê da Cruz,16,2A,1.5,100
+702,Giovanna Cunha,14,3A,0.7,81
+703,Vitor da Costa,16,3B,0.0,60
+704,Erick Cunha,16,2A,3.4,78
+705,Srta. Maria Fernanda Viana,15,1A,4.5,97
+706,Mariane Vargas,15,1A,0.9,58
+707,Maria Nascimento,15,2B,1.7,56
+708,Bryan Vieira,14,2B,5.5,69
+709,Emanuelly da Conceição,14,1A,2.1,67
+710,Dr. Augusto Sales,14,2A,2.7,99
+711,Alexandre Teixeira,17,2A,3.2,87
+712,Bernardo da Paz,14,2A,6.7,75
+713,Dra. Nina Nascimento,17,3B,6.7,90
+714,Yago Barbosa,14,3B,3.8,86
+715,Otávio Jesus,14,3A,4.6,78
+716,Lívia Cavalcanti,17,2A,0.0,65
+717,Nicole Brito,15,3A,5.4,73
+718,Aurora Barbosa,14,1A,1.4,96
+719,Bárbara Fernandes,14,3B,9.1,68
+720,Srta. Maria Isis Pastor,14,3B,9.0,55
+721,Vicente Barbosa,15,3B,9.2,100
+722,Maria Borges,15,1A,0.6,98
+723,Luigi da Paz,14,3A,1.1,69
+724,João Felipe Abreu,16,2B,5.6,97
+725,Vitor Aragão,15,1A,3.7,68
+726,Sra. Maria Helena Barbosa,15,2B,1.8,73
+727,João Felipe Gonçalves,17,3B,8.2,89
+728,André Cavalcante,17,2B,1.2,79
+729,Dra. Ana Andrade,17,1A,0.2,87
+730,Otto Nunes,15,2B,7.2,65
+731,Aylla Machado,14,2B,8.1,64
+732,Sr. Ryan da Mota,15,1B,0.3,85
+733,Diogo Andrade,16,3A,4.7,55
+734,Ana Carolina Marques,15,1A,4.7,91
+735,Dr. Matheus Freitas,17,1B,4.1,63
+736,Olivia Gomes,16,3B,0.6,75
+737,Fernando Borges,17,1B,7.6,66
+738,Mathias Lopes,14,2A,0.0,50
+739,Ana Carolina Costela,17,3A,3.5,100
+740,Davi Lucca Carvalho,16,1B,9.5,91
+741,Laís Moura,14,1A,5.0,100
+742,Diogo Câmara,14,1B,9.6,69
+743,Dra. Beatriz Leão,17,1A,1.9,81
+744,Breno da Costa,17,3A,1.4,55
+745,Srta. Caroline Sousa,17,2A,0.2,57
+746,Sr. Mateus Farias,17,2B,6.9,85
+747,Jade Abreu,14,3B,9.4,85
+748,Eduarda Nascimento,14,2B,2.4,88
+749,Srta. Luna Nogueira,15,2A,2.7,58
+750,Sra. Alice Moraes,16,2B,2.2,74
+751,Júlia Dias,17,2B,9.1,78
+752,Cecília Lopes,17,1A,0.1,91
+753,Emanuelly Fernandes,16,1A,6.9,82
+754,Luísa Novaes,17,2A,5.9,79
+755,Amanda Viana,16,3B,3.5,63
+756,Diogo Ferreira,17,1A,2.7,68
+757,Vinicius Viana,15,1A,9.9,78
+758,Luigi Borges,16,2B,5.1,53
+759,Sra. Luana Cardoso,16,2A,4.6,52
+760,Manuella Lopes,16,1B,3.1,59
+761,Maysa Nunes,17,3B,2.5,68
+762,Stella Pinto,14,3B,8.7,85
+763,Caio Fonseca,14,3A,3.9,57
+764,Sr. Eduardo Mendonça,15,3A,3.0,97
+765,Dra. Lorena Almeida,16,1B,5.4,71
+766,Léo Macedo,16,1B,2.4,91
+767,Dr. Danilo Brito,14,3A,0.8,95
+768,Léo Borges,16,2A,9.0,74
+769,Brayan Costa,15,1B,5.0,89
+770,Rafaela Sá,15,1B,3.8,53
+771,Isis Duarte,15,3B,2.3,65
+772,Sra. Bruna Gonçalves,15,1A,1.5,74
+773,Alexandre da Rosa,15,1B,4.1,78
+774,Fernanda Teixeira,14,2A,4.3,84
+775,Hellena Caldeira,16,2B,1.9,96
+776,Miguel Gomes,15,2A,6.2,96
+777,Emanuelly Cirino,16,1A,4.7,85
+778,Srta. Carolina Cavalcante,16,1A,9.6,66
+779,Vitor Hugo da Cruz,17,1B,7.0,62
+780,Juliana Camargo,16,2B,3.6,71
+781,Lorena Pacheco,14,3B,2.4,87
+782,Vitor Gabriel Ramos,16,1A,0.4,70
+783,Giovanna Garcia,17,2A,9.0,70
+784,Dr. Enzo Oliveira,16,3B,3.1,59
+785,Ana da Mota,17,2B,6.5,61
+786,Alice da Cunha,14,2A,6.7,96
+787,Benjamim Nascimento,14,3B,3.5,59
+788,José Pedro Garcia,15,3B,3.1,96
+789,Sra. Agatha Fernandes,16,1A,8.7,74
+790,Davi Miguel da Costa,17,3A,4.1,65
+791,Sr. Gustavo da Rocha,16,1B,9.5,94
+792,João Pedro Araújo,15,2A,0.4,64
+793,Miguel Cassiano,15,1B,5.4,84
+794,Murilo Montenegro,17,1B,6.4,65
+795,Augusto Abreu,16,1A,1.6,86
+796,Sr. José Fonseca,15,3B,3.9,87
+797,Brayan Martins,16,3A,6.0,53
+798,José Rios,16,1A,4.3,59
+799,Gustavo Henrique Sales,17,2B,0.3,51
+800,Eduardo Mendes,16,3B,7.6,77
+801,João Lucas da Rocha,14,2B,8.6,76
+802,Melina Garcia,17,3A,5.5,52
+803,João Vitor Gomes,16,3A,7.4,72
+804,Sr. Daniel Moraes,15,1B,7.3,100
+805,Lucas Dias,14,3B,5.7,100
+806,Melissa Ribeiro,16,1A,1.9,88
+807,Stephany Silveira,16,2B,0.2,96
+808,Lorena Vasconcelos,14,3B,5.7,75
+809,Mathias Cassiano,17,2A,8.1,88
+810,Isabela da Paz,17,1B,0.2,92
+811,Maria Helena Pinto,16,1B,1.1,89
+812,Enzo da Luz,16,3A,5.1,57
+813,Valentim Cavalcante,14,2A,3.3,90
+814,Sra. Ana Carolina Câmara,14,2B,5.8,78
+815,João Guilherme da Costa,15,1A,3.6,71
+816,Isaque Rios,14,3A,2.9,90
+817,Bruna Mendes,15,1A,1.6,51
+818,Melissa Ramos,15,3B,3.0,57
+819,Gabrielly da Luz,16,3A,7.4,89
+820,José Marques,15,1A,7.1,57
+821,Ana Vitória Cassiano,14,2A,2.0,74
+822,Arthur Gabriel Nunes,17,1A,4.1,66
+823,Diogo Vieira,14,1B,7.6,60
+824,Valentina Andrade,15,1B,6.3,93
+825,João Pedro Albuquerque,15,1A,6.4,95
+826,Emanuel Cassiano,16,1A,5.4,95
+827,Valentina Teixeira,14,1A,4.3,64
+828,Dr. Enzo da Cunha,17,3B,7.1,63
+829,Emanuella Oliveira,14,1B,0.2,61
+830,Renan Sampaio,16,2A,1.8,50
+831,Mariane da Conceição,14,2A,1.6,59
+832,Melissa da Costa,17,3A,8.3,63
+833,Maitê da Conceição,17,2A,4.4,84
+834,Pedro Lucas Carvalho,15,2B,1.2,100
+835,Alice Mendes,14,1A,3.4,66
+836,Diego Nascimento,17,1A,3.7,73
+837,André Cavalcante,17,1B,3.3,96
+838,Luigi Monteiro,14,3B,6.4,77
+839,Bella Campos,14,3A,9.9,86
+840,Léo Lima,15,3B,8.6,94
+841,Joana Borges,16,1B,0.2,75
+842,Isadora Ramos,17,2B,3.5,83
+843,Milena Barros,15,3B,0.3,88
+844,Emilly Nunes,15,2B,1.7,96
+845,Maria Julia Cavalcante,15,1A,4.6,55
+846,Gabrielly Vasconcelos,17,2A,5.2,68
+847,Dra. Maria Isis Oliveira,17,1A,1.2,97
+848,Erick Câmara,16,2A,2.8,81
+849,Maria Fernanda Farias,15,3B,3.5,65
+850,Luiz Fernando Jesus,14,2B,6.0,51
+851,Dr. Renan Barros,17,3A,5.8,64
+852,Maria Eduarda Melo,16,2A,4.5,56
+853,Heloisa Andrade,14,2B,8.4,74
+854,Sofia Nogueira,15,3B,3.3,57
+855,Maria Eduarda Gonçalves,15,2A,4.7,80
+856,Maria Isis Araújo,16,2B,5.9,83
+857,Igor Costela,17,2B,3.1,93
+858,Ravy Nogueira,15,1B,6.7,83
+859,Cauã Carvalho,17,1A,4.9,57
+860,Thales Sousa,16,1B,0.2,69
+861,Maya Ribeiro,15,1B,9.0,72
+862,Benjamin Cavalcanti,14,2A,8.7,92
+863,Srta. Alice Caldeira,14,3A,1.2,64
+864,Sra. Lunna da Mota,16,1B,0.9,69
+865,Fernando Moreira,16,3B,0.1,82
+866,Alexandre Garcia,17,1B,6.9,97
+867,Giovanna da Rosa,16,1A,3.7,75
+868,Maria Luísa Cunha,15,1B,0.9,54
+869,Eduardo Ferreira,14,2A,8.0,56
+870,Dra. Letícia da Rocha,15,3A,3.6,61
+871,Camila Borges,17,1B,0.2,69
+872,Henry Gabriel Nogueira,17,1A,9.6,73
+873,Srta. Mariana Dias,16,3B,8.9,83
+874,Antônio da Rosa,15,2B,8.3,51
+875,Olívia Cardoso,15,2B,9.1,55
+876,Sr. Bryan Brito,16,3A,3.4,56
+877,Antonella Carvalho,16,2B,4.6,64
+878,Maria Clara Rodrigues,16,2B,3.2,96
+879,Sra. Alice Garcia,15,2A,1.0,57
+880,Ana Julia Cardoso,14,1B,4.7,95
+881,Pedro Henrique Fonseca,15,1B,5.2,76
+882,Bernardo Cirino,14,1A,7.1,98
+883,Luigi Farias,16,2A,1.8,82
+884,Kaique Barros,17,3A,5.5,75
+885,Arthur Gabriel Mendes,17,2A,7.3,98
+886,Fernanda Rios,16,2A,4.4,56
+887,Juliana Sousa,16,1B,0.9,53
+888,Dom Araújo,16,3B,6.8,80
+889,Ana Santos,16,1B,3.9,92
+890,Theodoro Rios,16,1B,6.5,89
+891,Sr. José Pedro Ferreira,14,2B,2.7,100
+892,Srta. Joana Pimenta,15,1A,5.0,71
+893,Sr. Ryan Santos,16,2A,7.5,84
+894,Zoe Cavalcante,16,1B,8.5,63
+895,Ísis Ribeiro,17,2A,8.2,97
+896,Jade Barbosa,15,2B,6.9,72
+897,Sra. Sara Camargo,15,1B,7.6,57
+898,Arthur Miguel Moura,17,3B,0.4,62
+899,Maria Isis Castro,15,2B,9.7,63
+900,Davi Lucas Almeida,16,1A,0.1,56
+901,Helena Ribeiro,17,3B,3.2,92
+902,Dra. Stella Santos,14,3B,0.4,65
+903,Helena Pinto,14,2B,6.6,76
+904,Ester Nogueira,17,2B,0.8,93
+905,Eduarda da Cruz,17,2B,10.0,57
+906,Aylla Barbosa,16,2A,3.4,57
+907,Caleb Guerra,17,1A,0.7,72
+908,Rafael Marques,17,3B,4.8,74
+909,Rael Pinto,16,3B,9.2,90
+910,Mariana da Conceição,16,3B,1.0,98
+911,Sofia Lopes,15,2B,5.1,56
+912,Sra. Liz Montenegro,15,2A,8.6,65
+913,Eduarda Abreu,14,1B,2.9,94
+914,Vitor Gabriel Carvalho,15,3A,4.8,50
+915,Beatriz Teixeira,16,1A,4.4,76
+916,Renan Câmara,14,3B,2.0,66
+917,Vinicius Rocha,16,3A,9.2,54
+918,Dr. Caleb Gomes,17,3B,4.0,58
+919,Maria Sophia Nascimento,16,2B,5.2,91
+920,Stephany Rios,17,3B,8.8,91
+921,Benicio Moreira,14,2A,8.7,79
+922,Dra. Júlia Sampaio,14,3A,0.4,74
+923,Lucca Andrade,14,3B,9.7,91
+924,Cauê Dias,15,1A,3.2,91
+925,Stephany Dias,17,1B,4.2,93
+926,Alexia Viana,17,1B,7.5,51
+927,Luiz Felipe da Paz,17,3B,5.3,88
+928,Pedro Miguel da Conceição,14,2A,8.4,92
+929,Allana Araújo,14,1A,1.2,73
+930,Gael das Neves,16,3B,2.9,67
+931,Mariane Ferreira,15,2A,2.8,63
+932,Manuela Teixeira,16,1B,5.3,98
+933,Maria Julia Mendes,17,2A,7.4,91
+934,Felipe das Neves,16,3A,4.7,95
+935,Gabriela Silva,15,1B,0.8,61
+936,Esther Duarte,17,3A,2.7,63
+937,Maria Sophia Moura,14,2B,5.7,98
+938,Daniel Duarte,16,1B,8.5,63
+939,Vitor Gabriel Ramos,17,3A,8.6,61
+940,Júlia Gonçalves,14,1B,5.6,61
+941,Dra. Eloah Albuquerque,16,1A,2.1,69
+942,Cauê Gonçalves,14,2A,3.0,53
+943,Noah Fonseca,17,1B,8.9,82
+944,Bryan Mendonça,17,3A,0.2,99
+945,Ana Sophia Jesus,16,3B,2.7,93
+946,Maria Clara Moura,14,2A,1.4,62
+947,Bento da Mata,17,2A,1.9,75
+948,Lunna Vasconcelos,15,1A,2.7,85
+949,Sr. Mateus Costa,15,2A,5.1,55
+950,Ravy Santos,17,1A,2.2,56
+951,Lunna Casa Grande,15,2A,1.1,86
+952,Dr. Thales Costela,17,3A,8.5,96
+953,Srta. Clarice Freitas,14,2A,1.6,100
+954,Antônio Lopes,15,2A,8.5,75
+955,Marcela Fonseca,14,1A,9.1,82
+956,Giovanna Nascimento,15,2B,6.3,81
+957,Heloisa Cassiano,17,2B,7.7,91
+958,Dra. Maria Alice Ramos,14,2A,9.6,67
+959,Emilly Albuquerque,16,3A,6.6,68
+960,Fernando Ramos,14,1B,7.5,79
+961,Mariana Rezende,17,3A,1.3,92
+962,Milena da Mata,17,2A,6.1,83
+963,Lucca Mendonça,14,1A,9.5,83
+964,Emanuelly Guerra,14,3A,5.9,90
+965,Srta. Cecília Pastor,14,3B,1.9,57
+966,Caleb Gonçalves,16,3A,8.9,59
+967,Henry Gabriel Pinto,14,3B,5.6,99
+968,Nina da Conceição,14,2B,3.8,82
+969,Otto da Costa,14,1B,7.8,77
+970,Luna da Cunha,16,2A,3.5,75
+971,Samuel Moura,15,1B,7.6,65
+972,Asafe Almeida,14,1A,2.6,57
+973,Eloah Ramos,16,2B,8.3,81
+974,Noah Pacheco,14,2A,5.2,92
+975,Heitor Camargo,15,1B,2.3,84
+976,Maria Helena Viana,17,1B,1.5,89
+977,Sra. Caroline da Rocha,15,3B,7.3,73
+978,Bianca Barbosa,17,3A,9.8,54
+979,Nathan Rodrigues,17,2A,2.5,74
+980,Giovanna Barbosa,15,3B,4.6,58
+981,Rael Cirino,17,2A,8.0,82
+982,Isabelly Vieira,17,2A,4.9,63
+983,Vinícius Brito,17,3B,3.5,87
+984,Camila Santos,14,3B,8.7,68
+985,Dra. Heloisa Moreira,17,1A,5.1,74
+986,Emanuel Carvalho,16,2A,4.9,87
+987,Matheus Santos,17,1A,0.7,66
+988,Ana Luiza Abreu,16,1A,5.9,56
+989,Esther Almeida,15,3A,5.0,89
+990,Srta. Clara Farias,14,2B,6.6,58
+991,Vicente Marques,15,2B,3.4,75
+992,Daniel Nogueira,17,3A,1.6,86
+993,Isaac Rocha,15,2B,4.5,96
+994,Brenda Garcia,15,1B,2.4,51
+995,Alice Costa,15,2B,8.0,68
+996,Lunna Barros,15,2B,3.7,70
+997,Daniela Macedo,15,1A,0.9,91
+998,Anthony Gabriel da Cunha,14,3B,5.7,58
+999,Dante Fonseca,15,1B,8.5,95
