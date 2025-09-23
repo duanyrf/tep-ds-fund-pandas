@@ -6,5 +6,8 @@ dist/
 wheels/
 *.egg-info
 
+# respostas das atividades
+docs/solucoes/
+
 # Virtual environments
 .venv
